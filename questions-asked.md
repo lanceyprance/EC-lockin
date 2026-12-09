@@ -50,7 +50,11 @@ The short answer.
 
 ## Topic 7 — Operational amplifiers
 
-(none yet)
+**Q: Do we only ever work with op amps that have negative feedback?**
+
+For the exam, yes: every op-amp circuit in the 10 past papers and the homeworks has negative feedback, so always use the two rules (no input current, v+ = v−). Check: follow the output back. If it reaches the − input (through R, C or a plain wire), it's negative feedback. If it only reaches the + input or nothing, it's a comparator that saturates at ±Esat (Topic 18, never examined). The Sallen–Key filter has a capacitor back to the + side, but its output is also wired to the − input, so the rules still apply.
+
+📍 Notes: [Topic 7 §1 and §5](notes/07-op-amps.md)
 
 ---
 

@@ -5,7 +5,13 @@
 <title>EEEN20020 Exam Playbook</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="katex/katex.min.css">
+<script defer src="katex/katex.min.js"></script>
+<script defer src="katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});document.body.dataset.math='done'"></script>
 <style>
+.katex{font-size:1.07em}
+.katex-display{margin:4px 0}
+.f .katex-display>.katex{font-size:1.12em}
 @page{size:A4;margin:13mm 13mm 14mm}
 :root{--ink:#14213d;--soft:#55627a;--blue:#1f4fd1;--pale:#eef3fd;--line:#c9d4e6;--ok:#11804a;--bad:#c8322f;--amber:#b07800;--amb:#fff3d6}
 *{box-sizing:border-box}
@@ -74,10 +80,10 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <h3>The paper is always the same shape</h3>
 <table>
 <tr><th>Question</th><th>Marks</th><th>Time</th><th>What it is</th></tr>
-<tr><td>Q1 (a)–(e)</td><td>100 (5 × 20%)</td><td>55 min, 11 each</td><td>five short calculations from slots 1A to 1J</td></tr>
-<tr><td>Q2</td><td>50</td><td>30 min</td><td>a filter: H(ω), a special frequency, V<sub>out</sub>(t)</td></tr>
-<tr><td>Q3</td><td>50</td><td>30 min</td><td>diode waveform, FET amplifier, transformer load or RC square wave</td></tr>
-<tr><td>Check</td><td></td><td>5 min</td><td>units, signs, rad/deg</td></tr>
+<tr><td>Q1 (a)–(e)</td><td>100 (5 × 20%)</td><td>\(55 \min\), 11 each</td><td>five short calculations from slots 1A to 1J</td></tr>
+<tr><td>Q2</td><td>50</td><td>\(30 \min\)</td><td>a filter: \(H(\omega )\), a special frequency, \(V_\text{out}(t)\)</td></tr>
+<tr><td>Q3</td><td>50</td><td>\(30 \min\)</td><td>diode waveform, FET amplifier, transformer load or RC square wave</td></tr>
+<tr><td>Check</td><td></td><td>\(5 \min\)</td><td>units, signs, rad/deg</td></tr>
 </table>
 <p>200 marks in 120 minutes: <b>36 seconds a mark</b>. Stuck for 3 minutes? Write the formula you'd use (method marks), move on, come back.</p>
 
@@ -86,7 +92,7 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 
 <h3>Write every answer like this</h3>
 <p class="big">value + unit, 3 significant figures, rad or ° stated</p>
-<p>e.g. <b>0.909 V</b> · <b>6.35 Ω, 0.332 rad (19.0°)</b> · <b>V<sub>out</sub>(t) = 1.146 cos(2π·50 000 t + 2.338) V</b></p>
+<p>e.g. <b>0.909 V</b> · <b>6.35 Ω, 0.332 rad (19.0°)</b> · <b>\(V_\text{out}(t) = 1.146 \cos (2\pi \cdot 50\,000 t + 2.338)\) V</b></p>
 </div>
 
 <div>
@@ -94,26 +100,26 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <table class="idx">
 <tr><th>Code</th><th>The question says…</th></tr>
 <tr><td>1A</td><td>"calculate the voltage at node…", "current from node A to B", "power in voltage source": resistors + dc sources</td></tr>
-<tr><td>1B</td><td>two sources with <b>different frequencies</b> into resistors; "e<sub>2</sub>(t) as a function of time"</td></tr>
+<tr><td>1B</td><td>two sources with <b>different frequencies</b> into resistors; "\(e_{2}(t)\) as a function of time"</td></tr>
 <tr><td>1C</td><td>"Thévenin equivalent resistance" with a <b>diamond</b> (controlled) source</td></tr>
 <tr><td>1D</td><td>"has been at … for a long time", "switch closes", "at time t = …": step or switch</td></tr>
 <tr><td>1E</td><td>"stays there for … μs then returns to 0": <b>pulse</b>; "when does it cross zero"</td></tr>
-<tr><td>1F</td><td>"magnitude and phase of the impedance / admittance", "formula for Z<sub>12</sub>"</td></tr>
+<tr><td>1F</td><td>"magnitude and phase of the impedance / admittance", "formula for \(Z_{12}\)"</td></tr>
 <tr><td>1G</td><td>"average power dissipated in the load", "Cs for maximum power"</td></tr>
 <tr><td>1H</td><td>a <b>transformer</b> N1:N2 (power, turns ratio)</td></tr>
-<tr><td>1I</td><td>op amp with R ∥ C: "dc gain in dB and 3 dB bandwidth", "V<sub>out</sub>(t)"</td></tr>
-<tr><td>1J</td><td>a <b>diode</b> in Q1: "voltage at node 3 when V<sub>A</sub> = …", clipper max/min, bridge rectifier</td></tr>
-<tr><td>2A</td><td><b>Any Q2</b>: start here (plan, phase conditions, V<sub>out</sub>(t) template)</td></tr>
-<tr><td>2B</td><td>op amp, R ∥ C on both sides (Final 2025), or R, aR, bR + C (phase 135°)</td></tr>
+<tr><td>1I</td><td>op amp with \(R \parallel C\): "dc gain in dB and 3 dB bandwidth", "\(V_\text{out}(t)\)"</td></tr>
+<tr><td>1J</td><td>a <b>diode</b> in Q1: "voltage at node 3 when \(V_{A} = \dots\)", clipper \(\max /\min\), bridge rectifier</td></tr>
+<tr><td>2A</td><td><b>Any Q2</b>: start here (plan, phase conditions, \(V_\text{out}(t)\) template)</td></tr>
+<tr><td>2B</td><td>op amp, \(R \parallel C\) on both sides (Final 2025), or R, aR, bR + C (phase 135°)</td></tr>
 <tr><td>2C</td><td>Sallen–Key: R1, R2 in series to + input, C3 back to output, C4 to ground (phase −90°)</td></tr>
-<tr><td>2D</td><td>C1 into + input, or R ∥ C feedback non-inverting; difference amp with Rf ∥ Cf</td></tr>
+<tr><td>2D</td><td>C1 into + input, or \(R \parallel C\) feedback non-inverting; difference amp with Rf \(\parallel\) Cf</td></tr>
 <tr><td>2E</td><td>no op amp (passive R, L, C), "plot gain and phase", R–L input op amp</td></tr>
 <tr><td>3A</td><td>two diodes with batteries Vdc1, Vdc2: <b>clipper</b></td></tr>
-<tr><td>3B</td><td>diode then <b>C ∥ RL</b>: peak detector, ripple</td></tr>
+<tr><td>3B</td><td>diode then <b>\(C \parallel RL\)</b>: peak detector, ripple</td></tr>
 <tr><td>3C</td><td>diode in series, no C (half-wave); bridge; <b>C in series then diode</b> (clamper)</td></tr>
 <tr><td>3D</td><td><b>square wave</b> into R and C</td></tr>
-<tr><td>3E</td><td>g<sub>m</sub>V<sub>gs</sub> amplifier: "H = V<sub>o</sub>/V<sub>s</sub>", "g<sub>m</sub> for 20 dB"</td></tr>
-<tr><td>3F</td><td>transformer feeding R<sub>load</sub>, L<sub>load</sub>, C<sub>load</sub>: "Z<sub>load</sub>(jω)", "amplitude of e<sub>3</sub>"</td></tr>
+<tr><td>3E</td><td>\(g_{m}V_\text{gs}\) amplifier: "\(H = V_{o}/V_{s}\)", "\(g_{m}\) for 20 dB"</td></tr>
+<tr><td>3F</td><td>transformer feeding \(R_\text{load}\), \(L_\text{load}\), \(C_\text{load}\): "\(Z_\text{load}(j\omega )\)", "amplitude of \(e_{3}\)"</td></tr>
 <tr><td>X</td><td>last 5 minutes: the check-list</td></tr>
 </table>
 </div>
@@ -130,31 +136,31 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <tr><th>Job</th><th>My keys on the fx-991ZA PLUS II</th></tr>
 <tr><td>Complex mode</td><td><span class="fill"></span></td></tr>
 <tr><td>Type j (the calculator calls it i)</td><td><span class="fill"></span></td></tr>
-<tr><td>Type an angle ∠</td><td><span class="fill"></span></td></tr>
-<tr><td>Show answer as r∠θ</td><td><span class="fill"></span></td></tr>
+<tr><td>Type an angle \(\angle\)</td><td><span class="fill"></span></td></tr>
+<tr><td>Show answer as \(r\angle \theta\)</td><td><span class="fill"></span></td></tr>
 <tr><td>Show answer as a + bi</td><td><span class="fill"></span></td></tr>
 <tr><td>Back to normal mode</td><td><span class="fill"></span></td></tr>
 </table>
 <h3>Typing an impedance in one go (complex mode)</h3>
-<p>ω first: <b>ω = 2πf</b>. Then for Final 2025 Q1d:</p>
+<p>\(\omega\) first: <b>\(\omega = 2\pi f\)</b>. Then for Final 2025 Q1d:</p>
 <div class="f">6 + 2π×1000×430E−6 <b>i</b> + 1 ÷ (1÷137 + 2π×1000×252E−6 <b>i</b>)<br>→ 6.003 + 2.070i → <b>6.35∠0.332</b></div>
-<p>Parallel: <b>1 ÷ (1÷Z1 + 1÷Z2)</b>. Capacitor: <b>1 ÷ (ω C i)</b>. Inductor: <b>ω L i</b>.</p>
+<p>Parallel: <b>1 ÷ (1÷Z1 + 1÷Z2)</b>. Capacitor: <b>\(1 \div (\omega C i)\)</b>. Inductor: <b>\(\omega L i\)</b>.</p>
 <h3>Radians ↔ degrees</h3>
 <table>
 <tr><th>rad</th><td>0.785</td><td>1.571</td><td>2.356</td><td>3.142</td><td>0.927</td><td>0.332</td></tr>
 <tr><th>deg</th><td>45°</td><td>90°</td><td>135°</td><td>180°</td><td>53.1°</td><td>19.0°</td></tr>
 </table>
-<p>deg = rad × 180/π. If a box says (°) or "degrees", convert. If the question gives 135°, use 2.356 rad.</p>
+<p>deg = rad \(\times 180/\pi\). If a box says (°) or "degrees", convert. If the question gives 135°, use 2.356 rad.</p>
 <h3>Prefixes</h3>
 <table>
 <tr><th>p</th><th>n</th><th>μ</th><th>m</th><th>k</th><th>M</th></tr>
-<tr><td>10<sup>−12</sup></td><td>10<sup>−9</sup></td><td>10<sup>−6</sup></td><td>10<sup>−3</sup></td><td>10<sup>3</sup></td><td>10<sup>6</sup></td></tr>
+<tr><td>\(10^{-12}\)</td><td>\(10^{-9}\)</td><td>\(10^{-6}\)</td><td>\(10^{-3}\)</td><td>\(10^{3}\)</td><td>\(10^{6}\)</td></tr>
 </table>
-<p>kΩ × nF = <b>μs</b> · kΩ × μF = <b>ms</b> · mH ÷ kΩ = <b>μs</b> <br>f = 1/(2πRC): RC in <b>μs</b> gives <b>MHz</b>, RC in <b>ms</b> gives <b>kHz</b> (e.g. 10 kΩ × 1 nF = 10 μs → 0.0159 MHz = 15.9 kHz)</p>
+<p>kΩ × nF = <b>μs</b> · kΩ × μF = <b>ms</b> · mH ÷ kΩ = <b>μs</b> <br>\(f = 1/(2\pi RC)\): RC in <b>μs</b> gives <b>MHz</b>, RC in <b>ms</b> gives <b>kHz</b> (e.g. 10 kΩ × 1 nF = 10 μs → 0.0159 MHz = 15.9 kHz)</p>
 <h3>Useful exponentials</h3>
 <table>
 <tr><th>x</th><td>0.25</td><td>0.5</td><td>1</td><td>1.5</td><td>2</td><td>3</td><td>5</td></tr>
-<tr><th>e<sup>−x</sup></th><td>0.779</td><td>0.607</td><td>0.368</td><td>0.223</td><td>0.135</td><td>0.050</td><td>0.007</td></tr>
+<tr><th>\(e^{-x}\)</th><td>0.779</td><td>0.607</td><td>0.368</td><td>0.223</td><td>0.135</td><td>0.050</td><td>0.007</td></tr>
 </table>
 <h3>If you can't finish a part</h3>
 <p>Write: the formula you'd use, which values go where, and the unit. Method marks are real.</p>
@@ -162,15 +168,15 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div>
 <h3>The ten traps that cost marks in these papers</h3>
 <ol class="recipe">
-<li><b>Peak vs rms:</b> 325 cos(…) is a <b>peak</b>. Average power has a <b>½</b>: P = ½|I|²R.</li>
-<li><b>sin vs cos:</b> sin x = cos(x − 1.571). Keep the input's function, or convert both.</li>
-<li><b>Quadrant:</b> a + jb with a &lt; 0: angle = tan⁻¹(b/a) + π (or − π). Use the calculator's r∠θ.</li>
-<li><b>Which frequency?</b> cos(πf<sub>0</sub>t) is f<sub>0</sub>/2 (Resit 2024 Q2d). sin(10<sup>6</sup>t) means ω = 10<sup>6</sup> rad/s, not f.</li>
+<li><b>Peak vs rms:</b> \(325 \cos (\dots )\) is a <b>peak</b>. Average power has a <b>½</b>: P = ½|I|²R.</li>
+<li><b>\(\sin\) vs \(\cos\):</b> \(\sin x = \cos (x - 1.571)\). Keep the input's function, or convert both.</li>
+<li><b>Quadrant:</b> a + jb with a &lt; 0: angle \(= \tan ^{-1}(b/a) + \pi\) (or \(- \pi\)). Use the calculator\('s r\angle \theta\).</li>
+<li><b>Which frequency?</b> \(\cos (\pi f_{0}t)\) is \(f_{0}/2\) (Resit 2024 Q2d). \(\sin (10^{6}t)\) means \(\omega = 10^{6}\) rad/s, not f.</li>
 <li><b>Arrow direction:</b> the answer's sign follows the drawn arrow (Final 2024 Q1b gives −0.859 mA).</li>
 <li><b>Voltage division only with the same current.</b> At a node with 3 branches, write KCL.</li>
 <li><b>Turning sources off:</b> V source → short, I source → open. <b>Never</b> turn off a diamond.</li>
-<li><b>Transients:</b> write <b>start, end, τ</b> first. τ uses the R seen by the C or L with sources off.</li>
-<li><b>Units:</b> μs vs ms, nF vs μF. Check τ makes sense against the times in the question.</li>
+<li><b>Transients:</b> write <b>start, end, \(\tau\)</b> first. \(\tau\) uses the R seen by the C or L with sources off.</li>
+<li><b>Units:</b> μs vs ms, nF vs μF. Check \(\tau\) makes sense against the times in the question.</li>
 <li><b>Missing data:</b> if a value isn't given (Final 2024 Q3 turns ratio), state an assumption and answer with a formula.</li>
 </ol>
 <h3>Every answer box format</h3>
@@ -178,9 +184,9 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <tr><th>Asked for</th><th>Write</th></tr>
 <tr><td>a formula, "symbols only"</td><td>simplified fraction, every symbol from the question</td></tr>
 <tr><td>a magnitude and phase</td><td>size with unit, angle with rad and °</td></tr>
-<tr><td>V<sub>out</sub>(t)</td><td>A cos(ωt + θ) with numbers: A in V, ω in rad/s (or 2πf), θ in rad</td></tr>
-<tr><td>a sketch</td><td>axes, units, input dashed, max, min, period marked with numbers</td></tr>
-<tr><td>gain in dB</td><td>20 log<sub>10</sub>|H|, and say "inverting" if it is</td></tr>
+<tr><td>\(V_\text{out}(t)\)</td><td>\(A \cos (\omega t + \theta )\) with numbers: A in V, \(\omega\) in rad/s (or 2πf), θ in rad</td></tr>
+<tr><td>a sketch</td><td>axes, units, input dashed, \(\max\), \(\min\), period marked with numbers</td></tr>
+<tr><td>gain in dB</td><td>\(20 \log _{10}|H|\), and say "inverting" if it is</td></tr>
 </table>
 </div>
 </div>
@@ -191,27 +197,31 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="head"><span class="code">1A</span><div><h2>Resistive network: node voltages</h2><div class="where">Q1 (a) or (b) · 20% · every paper · Topic 5 (and 4) · about 8 minutes</div></div></div>
 <div class="spot">
 <div class="grid2"><div class="fig"><img src="../img/papers/f2025-1a.png"><div class="cap">Final 2025 Q1a (bridge)</div></div><div class="fig"><img src="../img/papers/f2021-1b.png"><div class="cap">Final 2021 Q1b (floating source)</div></div><div class="fig"><img src="../img/papers/f2023-1b.png"><div class="cap">Final 2023 Q1b (two batteries)</div></div><div class="fig"><img src="../img/papers/f2022-1b.png"><div class="cap">Final 2022 Q1b (current source)</div></div></div>
-<div class="cues"><p><b>Spot it:</b> only resistors and <b>dc</b> sources. "Calculate the voltage at node 2", "V<sub>24</sub>", "the current from node A to node B through R5", "power dissipated in V3".</p>
+<div class="cues"><p><b>Spot it:</b> only resistors and <b>dc</b> sources. "Calculate the voltage at node 2", "\(V_{24}\)", "the current from node A to node B through R5", "power dissipated in V3".</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>Pick <b>ground</b> (the bottom wire, or the node they measure from: V<sub>24</sub> → node 4).</li>
+<li>Pick <b>ground</b> (the bottom wire, or the node they measure from: \(V_{24}\) → node 4).</li>
 <li>Any V source from a node to ground: that node is <b>known</b>.</li>
-<li>Floating V source between a and b: write e<sub>a</sub> = e<sub>b</sub> + V and treat a, b as <b>one</b> supernode.</li>
-<li>For each unknown node (or supernode): <b>KCL, every branch leaving = 0</b>. Each resistor: (e<sub>here</sub> − e<sub>other</sub>)/R. Each current source: its value (+ if it leaves, − if it enters).</li>
+<li>Floating V source between a and b: write \(e_{a} = e_{b} + V\) and treat a, b as <b>one</b> supernode.</li>
+<li>For each unknown node (or supernode): <b>KCL, every branch leaving = 0</b>. Each resistor: \((e_\text{here} - e_\text{other})/R\). Each current source: its value (+ if it leaves, − if it enters).</li>
 <li>Solve (one unknown: by hand; two: calculator equation mode).</li>
-<li>Answer what's asked: V<sub>ab</sub> = e<sub>a</sub> − e<sub>b</sub>; I = (e<sub>a</sub> − e<sub>b</sub>)/R in the direction asked.</li>
+<li>Answer what's asked: \(V_\text{ab} = e_{a} - e_{b}\); \(I = (e_{a} - e_{b})/R\) in the direction asked.</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">One node fed through resistors (Millman)</span><span class="big">e = (V<sub>1</sub>/R<sub>1</sub> + V<sub>2</sub>/R<sub>2</sub> + … + I<sub>in</sub>) ÷ (1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub> + …)</span><br><span class="small">A resistor straight to ground counts as V = 0 on top, 1/R below. I<sub>in</sub> = current sources pushing into the node.</span></div>
-<div class="f"><span class="n">Bridge (current through the middle resistor R5)</span>V<sub>th</sub> = V<sub>s</sub>[R<sub>2</sub>/(R<sub>1</sub>+R<sub>2</sub>) − R<sub>4</sub>/(R<sub>3</sub>+R<sub>4</sub>)] &nbsp; (left divider minus right divider)<br>R<sub>th</sub> = R<sub>1</sub>∥R<sub>2</sub> + R<sub>3</sub>∥R<sub>4</sub> &nbsp;&nbsp; <span class="big">I = V<sub>th</sub> ÷ (R<sub>th</sub> + R<sub>5</sub>)</span></div>
-<div class="f"><span class="n">Power in a source</span>Current <b>into its +</b> terminal: P = V I is <b>absorbed</b>. Out of its +: <b>supplied</b>.</div>
-<div class="ex"><span class="t">Worked: Final 2025 Q1a (official 64.46 μA)</span><br>V<sub>s</sub> = 9 V, R1 = 1200, R2 = 2200 (A–ground), R3 = 3300, R4 = 4700 (B–ground), R5 = 5600 Ω.<br>KCL at A: (e<sub>A</sub>−9)/1200 + e<sub>A</sub>/2200 + (e<sub>A</sub>−e<sub>B</sub>)/5600 = 0<br>KCL at B: (e<sub>B</sub>−9)/3300 + e<sub>B</sub>/4700 + (e<sub>B</sub>−e<sub>A</sub>)/5600 = 0<br>e<sub>A</sub> = 5.7735 V, e<sub>B</sub> = 5.4125 V → <b>I = 0.3610/5600 = 64.46 μA</b>.<br>Bridge check: V<sub>th</sub> = 9(2200/3400 − 4700/8000) = 0.5360 V, R<sub>th</sub> = 776.5 + 1938.8 = 2715 Ω, I = 0.5360/8315 = 64.46 μA ✓</div>
+<div class="f"><span class="n">One node fed through resistors (Millman)</span>
+\[e=\frac{\frac{V_1}{R_1}+\frac{V_2}{R_2}+\cdots+I_\text{in}}{\frac{1}{R_1}+\frac{1}{R_2}+\frac{1}{R_3}+\cdots}\]
+<span class="small">A resistor straight to ground counts as \(V=0\) on top, \(1/R\) below. \(I_\text{in}\) = current sources pushing into the node.</span></div>
+<div class="f"><span class="n">Bridge (current through the middle resistor R5)</span>
+\[V_\text{th}=V_s\left(\frac{R_2}{R_1+R_2}-\frac{R_4}{R_3+R_4}\right)\quad\text{(left divider minus right divider)}\]
+\[R_\text{th}=R_1\parallel R_2+R_3\parallel R_4,\qquad I=\frac{V_\text{th}}{R_\text{th}+R_5}\]</div>
+<div class="f"><span class="n">Power in a source</span>Current <b>into its +</b> terminal: \(P=VI\) is <b>absorbed</b>. Out of its +: <b>supplied</b>.</div>
+<div class="ex"><span class="t">Worked: Final 2025 Q1a (official 64.46 μA)</span><br>\(V_{s} = 9\) V, R1 = 1200, R2 = 2200 (A–ground), R3 = 3300, R4 = 4700 (B–ground), R5 = 5600 Ω.<br>KCL at A: \((e_{A}-9)/1200 + e_{A}/2200 + (e_{A}-e_{B})/5600 = 0\)<br>KCL at B: \((e_{B}-9)/3300 + e_{B}/4700 + (e_{B}-e_{A})/5600 = 0\)<br>\(e_{A} = 5.7735\) V, \(e_{B} = 5.4125\) V → <b>I = 0.3610/5600 = 64.46 μA</b>.<br>Bridge check: \(V_\text{th} = 9(2200/3400 - 4700/8000) = 0.5360\) V, \(R_\text{th} = 776.5 + 1938.8 = 2715\) Ω, I = 0.5360/8315 = 64.46 μA ✓</div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Final 2021 Q1b (floating source)</span><br>V1 = 1 V at node 1, R2 = 2 kΩ (1–2), R3 = 3 kΩ (2–ground), V4 = 4 V (+ at 2), R5 = 5 kΩ (3–ground).<br>e<sub>3</sub> = e<sub>2</sub> − 4. Supernode {2, 3}: (e<sub>2</sub>−1)/2k + e<sub>2</sub>/3k + (e<sub>2</sub>−4)/5k = 0<br>×30k: 31 e<sub>2</sub> = 39 → <b>e<sub>2</sub> = 1.258 V</b></div>
-<div class="ex"><span class="t">Worked: Final 2022 Q1b (current source)</span><br>Node 4 is the reference, e<sub>1</sub> = 1 V. I4 = 0.5 mA pushes <b>into</b> node 2.<br>(e<sub>2</sub>−1)/2k + e<sub>2</sub>/3k = 0.5 mA → e<sub>2</sub> × 0.8333 mS = 1 mA → <b>V<sub>24</sub> = 1.2 V</b>.<br>A current source cuts the circuit in two: node 3 doesn't affect node 2.</div>
+<div class="ex"><span class="t">Worked: Final 2021 Q1b (floating source)</span><br>V1 = 1 V at node 1, R2 = 2 kΩ (1–2), R3 = 3 kΩ (2–ground), V4 = 4 V (+ at 2), R5 = 5 kΩ (3–ground).<br>\(e_{3} = e_{2} - 4\). Supernode {2, 3}: \((e_{2}-1)/2k + e_{2}/3k + (e_{2}-4)/5k = 0\)<br>×30k: \(31 e_{2} = 39\) → <b>\(e_{2} = 1.258\) V</b></div>
+<div class="ex"><span class="t">Worked: Final 2022 Q1b (current source)</span><br>Node 4 is the reference, \(e_{1} = 1\) V. I4 = 0.5 mA pushes <b>into</b> node 2.<br>\((e_{2}-1)/2k + e_{2}/3k = 0.5\) mA → \(e_{2} \times 0.8333\) mS = 1 mA → <b>\(V_{24} = 1.2\) V</b>.<br>A current source cuts the circuit in two: node 3 doesn't affect node 2.</div>
 <h3>Every past answer for this slot</h3>
 <table>
 <tr><th>Paper</th><th>Circuit</th><th>Answer</th></tr>
@@ -225,7 +235,7 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <tr><td>Resit 2021 Q1b</td><td>V + I source, I(R2) 1→2</td><td class="a">−2.2 mA</td></tr>
 <tr><td>Resit 2021 Q1a</td><td>series loop, P in V3</td><td class="a">3 mW absorbed</td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · Three branches meet at a node: <b>don't</b> use voltage division, write KCL. · "From node 1 to node 2" is (e<sub>1</sub> − e<sub>2</sub>)/R: a negative answer is fine, keep the sign. · Two sources in one series loop: the current source sets the current, resistors don't matter.</div>
+<div class="trap"><b class="h">Traps</b> · Three branches meet at a node: <b>don't</b> use voltage division, write KCL. · "From node 1 to node 2" is \((e_{1} - e_{2})/R\): a negative answer is fine, keep the sign. · Two sources in one series loop: the current source sets the current, resistors don't matter.</div>
 </div>
 </div>
 </section>
@@ -235,24 +245,26 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="head"><span class="code">1B</span><div><h2>Two sources, different frequencies (superposition)</h2><div class="where">Q1 (a) · 20% · Final 2024, Resit 2025 · Topic 4 §1 · about 8 minutes</div></div></div>
 <div class="spot">
 <div class="fig"><img src="../img/papers/f2024-1a.png"><div class="cap">Final 2024 Q1a / Resit 2025 Q1a: V1 through R1, V2 through R3, R2 to ground</div></div>
-<div class="cues"><p><b>Spot it:</b> two sources like <b>5 sin(2000πt)</b> and <b>2 cos(5000πt)</b>, only resistors. "Derive a formula for e<sub>2</sub>(t)… hence calculate e<sub>2</sub> at t = 1.25 ms."</p>
+<div class="cues"><p><b>Spot it:</b> two sources like <b>\(5 \sin (2000\pi t)\)</b> and <b>\(2 \cos (5000\pi t)\)</b>, only resistors. "Derive a formula for \(e_{2}(t)\dots\) hence calculate \(e_{2}\) at t = 1.25 ms."</p>
 <h3>Recipe</h3>
 <ol class="recipe">
 <li>Only resistors, so each source passes through with <b>no phase shift</b>. Don't use phasors.</li>
-<li>Find the two weights with Millman (one node): k<sub>1</sub> = G<sub>1</sub>/(G<sub>1</sub>+G<sub>2</sub>+G<sub>3</sub>), k<sub>3</sub> = G<sub>3</sub>/(G<sub>1</sub>+G<sub>2</sub>+G<sub>3</sub>), with G = 1/R.</li>
-<li>Write e<sub>2</sub>(t) = k<sub>1</sub>V<sub>1</sub>(t) + k<sub>3</sub>V<sub>2</sub>(t), keeping sin as sin and cos as cos.</li>
-<li>Put the time in. <b>Calculator in radians</b>: sin(2000π × 0.00125) = sin(7.854) = 1.</li>
-<li>Current through R1 from 1 to 2: i<sub>1</sub> = (V<sub>1</sub> − e<sub>2</sub>)/R<sub>1</sub>.</li>
+<li>Find the two weights with Millman (one node): \(k_{1} = G_{1}/(G_{1}+G_{2}+G_{3})\), \(k_{3} = G_{3}/(G_{1}+G_{2}+G_{3})\), with G = 1/R.</li>
+<li>Write \(e_{2}(t) = k_{1}V_{1}(t) + k_{3}V_{2}(t)\), keeping \(\sin\) as \(\sin\) and \(\cos\) as \(\cos\).</li>
+<li>Put the time in. <b>Calculator in radians</b>: \(\sin (2000\pi \times 0.00125) = \sin (7.854) = 1\).</li>
+<li>Current through R1 from 1 to 2: \(i_{1} = (V_{1} - e_{2})/R_{1}\).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">The formula (R1 = 1200, R2 = 2200, R3 = 3300 Ω in both papers)</span><span class="big">e<sub>2</sub>(t) = 0.5238 V<sub>1</sub>(t) + 0.1905 V<sub>2</sub>(t)</span><br>G<sub>1</sub> = 0.8333 mS, G<sub>2</sub> = 0.4545 mS, G<sub>3</sub> = 0.3030 mS, sum 1.5909 mS</div>
-<div class="ex"><span class="t">Worked: Final 2024 Q1a</span><br>V1 = 5 sin(2000πt), V2 = 2 cos(5000πt).<br><b>e<sub>2</sub>(t) = 2.619 sin(2000πt) + 0.381 cos(5000πt) V</b><br>t = 1.25 ms: sin(2.5π) = 1, cos(6.25π) = 0.7071 → <b>e<sub>2</sub> = 2.888 V</b></div>
+<div class="f"><span class="n">The formula (R1 = 1200, R2 = 2200, R3 = 3300 Ω in both papers)</span>
+\[e_2(t)=\frac{G_1V_1(t)+G_3V_2(t)}{G_1+G_2+G_3}=0.5238\,V_1(t)+0.1905\,V_2(t)\]
+\(G_1=0.8333\) mS, \(G_2=0.4545\) mS, \(G_3=0.3030\) mS, sum 1.5909 mS</div>
+<div class="ex"><span class="t">Worked: Final 2024 Q1a</span><br>\(V_{1} = 5 \sin (2000\pi t)\), \(V_{2} = 2 \cos (5000\pi t)\).<br><b>\(e_{2}(t) = 2.619 \sin (2000\pi t) + 0.381 \cos (5000\pi t)\) V</b><br>t = 1.25 ms: \(\sin (2.5\pi ) = 1\), \(\cos (6.25\pi ) = 0.7071\) → <b>\(e_{2} = 2.888\) V</b></div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Resit 2025 Q1a (current i1, 1 → 2)</span><br>V1 = 2 sin(2000πt), V2 = 5 cos(5000πt).<br>e<sub>2</sub> = 1.048 sin(2000πt) + 0.952 cos(5000πt)<br>i<sub>1</sub> = (V<sub>1</sub> − e<sub>2</sub>)/1200 = <b>0.794 [sin(2000πt) − cos(5000πt)] mA</b><br>t = 1 ms: sin(2π) = 0, cos(5π) = −1 → <b>i<sub>1</sub> = 0.794 mA</b></div>
-<div class="trap"><b class="h">Traps</b> · Different frequencies can't be added as phasors: keep two separate terms. · Degrees mode gives nonsense for sin(2000π × t). · "Hence, or otherwise": the formula gets marks on its own, so write it before the number.</div>
+<div class="ex"><span class="t">Worked: Resit 2025 Q1a (current i1, 1 → 2)</span><br>\(V_{1} = 2 \sin (2000\pi t)\), \(V_{2} = 5 \cos (5000\pi t)\).<br>\(e_{2} = 1.048 \sin (2000\pi t) + 0.952 \cos (5000\pi t)\)<br>\(i_{1} = (V_{1} - e_{2})/1200\) = <b>\(0.794 [\sin (2000\pi t) - \cos (5000\pi t)]\) mA</b><br>t = 1 ms: \(\sin (2\pi ) = 0\), \(\cos (5\pi ) = -1\) → <b>\(i_{1} = 0.794\) mA</b></div>
+<div class="trap"><b class="h">Traps</b> · Different frequencies can't be added as phasors: keep two separate terms. · Degrees mode gives nonsense for \(\sin (2000\pi \times t)\). · "Hence, or otherwise": the formula gets marks on its own, so write it before the number.</div>
 </div>
 </div>
 </section>
@@ -261,32 +273,37 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <section class="sec">
 <div class="head"><span class="code">1C</span><div><h2>Thévenin resistance with a controlled source</h2><div class="where">Q1 (b) · 20% · Final 2025 Q1b (official), Homework 2 Q1c · Topic 6 §3, §4 · about 8 minutes</div></div></div>
 <div class="spot">
-<div class="fig"><img src="../img/papers/f2025-1b.png"><div class="cap">Final 2025 Q1b: CCCS β·I(Rpi) pushes into node A</div></div>
-<div class="cues"><p><b>Spot it:</b> a <b>diamond</b> source (F, β I<sub>b</sub>, g<sub>m</sub>V<sub>gs</sub>) and "Thévenin equivalent resistance to the left of A and B" or "R<sub>L</sub> for maximum power".</p>
+<div class="fig"><img src="../img/papers/f2025-1b.png"><div class="cap">Final 2025 Q1b: CCCS \(\beta \cdot I\)(Rpi) pushes into node A</div></div>
+<div class="cues"><p><b>Spot it:</b> a <b>diamond</b> source \((F, \beta I_{b}, g_{m}V_\text{gs})\) and "Thévenin equivalent resistance to the left of A and B" or "\(R_{L}\) for maximum power".</p>
 <h3>Recipe (test source)</h3>
 <ol class="recipe">
 <li>Turn off the <b>independent</b> source (V → short). <b>Keep the diamond.</b></li>
-<li>Put a test voltage v<sub>t</sub> on A (B = ground).</li>
-<li>Write the controlling current or voltage in terms of v<sub>t</sub> (e.g. I(Rpi) = −v<sub>t</sub>/(R<sub>s</sub>+R<sub>pi</sub>), flowing towards A).</li>
-<li>KCL at A: i<sub>t</sub> = sum of currents leaving A into everything else (the diamond counts as − if it pushes in).</li>
-<li>R<sub>th</sub> = v<sub>t</sub>/i<sub>t</sub>. If it asks for max-power R<sub>L</sub>: R<sub>L</sub> = R<sub>th</sub>.</li>
+<li>Put a test voltage \(v_{t}\) on A (B = ground).</li>
+<li>Write the controlling current or voltage in terms of \(v_{t}\) (e.g. I(Rpi) = −\(v_{t}\)/(\(R_{s}\)+\(R_\text{pi}\)), flowing towards A).</li>
+<li>KCL at A: \(i_{t}\) = sum of currents leaving A into everything else (the diamond counts as − if it pushes in).</li>
+<li>\(R_\text{th} = v_{t}/i_{t}\). If it asks for \(\max -\)power \(R_{L}\): \(R_{L} = R_\text{th}\).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Family 1: CCCS pushes β·I into the output node, I flows towards it through R<sub>s</sub> + r<sub>π</sub></span><span class="big">R<sub>th</sub> = R<sub>o</sub> ∥ (R<sub>s</sub> + r<sub>π</sub>)/(β + 1)</span><br><span class="small">The input resistors look (β+1) times smaller. Final 2025 Q1b, HW2 Q1c.</span></div>
-<div class="f"><span class="n">Family 2: CCCS and R<sub>o</sub> from output to node 4, emitter resistor R<sub>E</sub> from 4 to ground</span><span class="big">R<sub>th</sub> = R<sub>o</sub>[1 + βR<sub>E</sub>/(R<sub>E</sub> + R<sub>s</sub> + r<sub>π</sub>)] + R<sub>E</sub> ∥ (R<sub>s</sub> + r<sub>π</sub>)</span><br><span class="small">R<sub>E</sub> makes the output resistance huge. HW2 (2025) Q1c: 616 kΩ (official).</span></div>
-<div class="f"><span class="n">Amplifier model with a VCVS (A v<sub>1</sub>)</span>v<sub>L</sub>/v<sub>s</sub> = [R<sub>i</sub>/(R<sub>s</sub>+R<sub>i</sub>)] · A · [R<sub>L</sub>/(R<sub>o</sub>+R<sub>L</sub>)] &nbsp;·&nbsp; R<sub>th</sub> at the output = R<sub>o</sub></div>
+<div class="f"><span class="n">Family 1: CCCS pushes \(\beta I\) into the output node, \(I\) flows towards it through \(R_s+r_\pi\)</span>
+\[R_\text{th}=R_o\parallel\frac{R_s+r_\pi}{\beta+1}\]
+<span class="small">The input resistors look \((\beta+1)\) times smaller. Final 2025 Q1b, HW2 Q1c.</span></div>
+<div class="f"><span class="n">Family 2: CCCS and \(R_o\) from output to node 4, emitter resistor \(R_E\) from 4 to ground</span>
+\[R_\text{th}=R_o\left[1+\frac{\beta R_E}{R_E+R_s+r_\pi}\right]+R_E\parallel(R_s+r_\pi)\]
+<span class="small">\(R_E\) makes the output resistance huge. HW2 (2025) Q1c: 616 kΩ (official).</span></div>
+<div class="f"><span class="n">Amplifier model with a VCVS (\(A v_1\))</span>
+\[\frac{v_L}{v_s}=\frac{R_i}{R_s+R_i}\cdot A\cdot\frac{R_L}{R_o+R_L}\qquad R_\text{th}\text{ at the output}=R_o\]</div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Final 2025 Q1b (official 28.1 Ω)</span><br>R<sub>s</sub> = 50 Ω, R<sub>pi</sub> = 5600 Ω, β = 200, R<sub>o</sub> = 100 kΩ. V<sub>s</sub> (a sine) doesn't matter.<br>I(Rpi) = −v<sub>t</sub>/5650. i<sub>t</sub> = v<sub>t</sub>/R<sub>o</sub> + (1+β)v<sub>t</sub>/5650.<br><b>R<sub>th</sub> = 100k ∥ 5650/201 = 100k ∥ 28.11 = 28.1 Ω</b></div>
+<div class="ex"><span class="t">Worked: Final 2025 Q1b (official 28.1 Ω)</span><br>\(R_{s} = 50\) Ω, \(R_\text{pi} = 5600\) Ω, \(\beta = 200\), \(R_{o} = 100\) kΩ. \(V_{s}\) (a sine) doesn't matter.<br>I(Rpi) = −\(v_{t}\)/5650. \(i_{t} = v_{t}/R_{o} + (1+\beta )v_{t}/5650\).<br><b>\(R_\text{th} = 100k \parallel 5650/201 = 100k \parallel 28.11 = 28.1\) Ω</b></div>
 <table>
 <tr><th>Paper</th><th>Values</th><th>Answer</th></tr>
-<tr><td>Final 2025 Q1b</td><td>50 Ω, 5600 Ω, β 200, 100 kΩ</td><td class="a">28.1 Ω <span class="off">official</span></td></tr>
-<tr><td>HW2 Q1c (2026)</td><td>100 Ω, 10 kΩ, β 199, 100 kΩ</td><td class="a">50.47 Ω (= R<sub>L</sub>)</td></tr>
-<tr><td>HW2 Q1c (2025)</td><td>50, 10k, β 150, R<sub>E</sub> 470, 80 kΩ</td><td class="a">616 kΩ <span class="off">official</span></td></tr>
+<tr><td>Final 2025 Q1b</td><td>50 Ω, 5600 Ω, \(\beta 200\), 100 kΩ</td><td class="a">28.1 Ω <span class="off">official</span></td></tr>
+<tr><td>HW2 Q1c (2026)</td><td>100 Ω, 10 kΩ, \(\beta 199\), 100 kΩ</td><td class="a">50.47 Ω \((= R_{L})\)</td></tr>
+<tr><td>HW2 Q1c (2025)</td><td>50, 10k, \(\beta 150\), \(R_{E} 470\), 80 kΩ</td><td class="a">616 kΩ <span class="off">official</span></td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · Switching the diamond off gives R<sub>o</sub> ∥ (R<sub>s</sub>+r<sub>π</sub>), which is wrong. · Watch the diamond's arrow: pushing <b>into</b> A or pulling out changes the sign. · Not sure which family? Do the test source: it always works.</div>
+<div class="trap"><b class="h">Traps</b> · Switching the diamond off gives \(R_{o} \parallel (R_{s}+r_{\pi})\), which is wrong. · Watch the diamond's arrow: pushing <b>into</b> A or pulling out changes the sign. · Not sure which family? Do the test source: it always works.</div>
 </div>
 </div>
 </section>
@@ -302,20 +319,23 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <li>Find the <b>C voltage</b> or <b>L current</b>: those can't jump.</li>
 <li><b>Start</b> = its value before the change (long time: C open, L short).</li>
 <li><b>End</b> = its value long after the change (C open, L short).</li>
-<li><b>τ</b> = R<sub>th</sub>C or L/R<sub>th</sub>, R<sub>th</sub> seen by the C or L with sources off.</li>
-<li>Plug into the master formula with Δt = t − t<sub>switch</sub>.</li>
-<li>Convert to what's asked (e.g. e<sub>3</sub> = R<sub>4</sub> × i). Check the sign against any arrow.</li>
+<li><b>\(\tau\)</b> \(= R_\text{th}C\) or \(L/R_\text{th}\), \(R_\text{th}\) seen by the C or L with sources off.</li>
+<li>Plug into the master formula with \(\Delta t = t - t_\text{switch}\).</li>
+<li>Convert to what's asked (e.g. \(e_{3} = R_{4} \times i\)). Check the sign against any arrow.</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Master formula (every transient in these papers)</span><span class="big">X(t) = X<sub>end</sub> + (X<sub>start</sub> − X<sub>end</sub>) e<sup>−(t − t<sub>0</sub>)/τ</sup></span><br>Charging from 0: X = X<sub>end</sub>(1 − e<sup>−Δt/τ</sup>) · Discharging to 0: X = X<sub>start</sub> e<sup>−Δt/τ</sup><br>After 1τ: 63% of the way · 5τ: done</div>
-<div class="f"><span class="n">Switch into a divider (Resit 2021 Q1c)</span>Replace everything the L or C sees by V<sub>th</sub>, R<sub>th</sub>. Then i<sub>end</sub> = V<sub>th</sub>/R<sub>th</sub> (L) or v<sub>end</sub> = V<sub>th</sub> (C), τ = L/R<sub>th</sub> or R<sub>th</sub>C.</div>
-<div class="ex"><span class="t">Worked: Final 2023 Q1c</span><br>V1 – R2 1 kΩ – L3 100 mH – R4 1200 Ω. V1 1 V → 2 V at 100 μs. e<sub>3</sub> at 150 μs?<br>Start i = 1/2200 = 0.4545 mA · End = 0.9091 mA · τ = 0.1/2200 = 45.45 μs · Δt = 50 μs<br>i = 0.9091 − 0.4545 e<sup>−1.1</sup> = 0.7578 mA → <b>e<sub>3</sub> = 1200 i = 0.909 V</b></div>
+<div class="f"><span class="n">Master formula (every transient in these papers)</span>
+\[X(t)=X_\text{end}+\left(X_\text{start}-X_\text{end}\right)e^{-(t-t_0)/\tau}\]
+Charging from 0: \(X=X_\text{end}\left(1-e^{-\Delta t/\tau}\right)\) · Discharging to 0: \(X=X_\text{start}\,e^{-\Delta t/\tau}\)<br>After \(1\tau\): 63% of the way · \(5\tau\): done</div>
+<div class="f"><span class="n">Switch into a divider (Resit 2021 Q1c)</span>Replace everything the L or C sees by \(V_\text{th}\), \(R_\text{th}\). Then
+\[i_\text{end}=\frac{V_\text{th}}{R_\text{th}}\ (L)\quad\text{or}\quad v_\text{end}=V_\text{th}\ (C),\qquad \tau=\frac{L}{R_\text{th}}\ \text{or}\ R_\text{th}C\]</div>
+<div class="ex"><span class="t">Worked: Final 2023 Q1c</span><br>V1 – R2 1 kΩ – L3 100 mH – R4 1200 Ω. V1 1 V → 2 V at 100 μs. \(e_{3}\) at 150 μs?<br>Start i = 1/2200 = 0.4545 mA · End = 0.9091 mA \(\cdot \tau = 0.1/2200 = 45.45\) μ\(s \cdot \Delta t = 50\) μs<br>\(i = 0.9091 - 0.4545 e^{-1.1} = 0.7578\) mA → <b>\(e_{3} = 1200 i = 0.909\) V</b></div>
 </div>
 <div>
 <table>
-<tr><th>Paper</th><th>Start → End</th><th>τ</th><th>Answer</th></tr>
+<tr><th>Paper</th><th>Start → End</th><th>\(\tau\)</th><th>Answer</th></tr>
 <tr><td>Final 2023 Q1c</td><td>0.4545 → 0.9091 mA</td><td>45.45 μs</td><td class="a">e3 = 0.909 V</td></tr>
 <tr><td>Resit 2024 Q1c</td><td>0 → 0.8 mA</td><td>40 μs</td><td class="a">I(R4) = 0.571 mA</td></tr>
 <tr><td>Final 2022 Q1c</td><td>1 → 2 V</td><td>1.034 ms</td><td class="a">e2 = 1.620 V</td></tr>
@@ -327,7 +347,7 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <tr><td>HW3 (2025) Q1c</td><td>0 → 0.833 mA</td><td>15 μs</td><td class="a">IL 614 μA, VL 264 mV <span class="off">official</span></td></tr>
 <tr><td>HW3 (2025) Q1d</td><td>0 → 5 V</td><td>120 μs</td><td class="a">2.83 V <span class="off">official</span></td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · The resistor current <b>can</b> jump: always go through v<sub>C</sub> or i<sub>L</sub>. · τ for L uses the <b>total</b> R round its loop (R2 + R4), not one resistor. · A resistor directly across an ideal source (HW3 2025 Q1c) doesn't change τ. · Check units: 0.1 H / 2200 Ω = 45 <b>μs</b>.</div>
+<div class="trap"><b class="h">Traps</b> · The resistor current <b>can</b> jump: always go through \(v_{C}\) or \(i_{L}\). \(\cdot \tau\) for L uses the <b>total</b> R round its loop (R2 + R4), not one resistor. · A resistor directly across an ideal source (HW3 2025 Q1c) doesn't change \(\tau\). · Check units: 0.1 H / 2200 Ω = 45 <b>μs</b>.</div>
 </div>
 </div>
 </section>
@@ -340,22 +360,24 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="cues"><p><b>Spot it:</b> "stepped up to 5 V, stays there for 100 μs, then steps back to 0 V and remains there".</p>
 <h3>Recipe: two stages</h3>
 <ol class="recipe">
-<li>τ = L/(R<sub>1</sub>+R<sub>2</sub>), the same in both stages.</li>
-<li><b>Stage 1</b> (pulse on): from 0 towards V/(R<sub>1</sub>+R<sub>2</sub>). Value at the end of the pulse: i<sub>p</sub>.</li>
-<li><b>Stage 2</b> (pulse off): from i<sub>p</sub> towards 0: i = i<sub>p</sub> e<sup>−(t − t<sub>off</sub>)/τ</sup>.</li>
-<li>Node voltage after the pulse: V1 = 0, so e<sub>2</sub> = 0 − R<sub>1</sub> i (negative!).</li>
+<li>\(\tau = L/(R_{1}+R_{2})\), the same in both stages.</li>
+<li><b>Stage 1</b> (pulse on): from 0 towards \(V/(R_{1}+R_{2})\). Value at the end of the pulse: \(i_{p}\).</li>
+<li><b>Stage 2</b> (pulse off): from \(i_{p}\) towards 0: \(i = i_{p} e^{-(t - t_\text{off})/\tau}\).</li>
+<li>Node voltage after the pulse: V1 = 0, so \(e_{2} = 0 - R_{1} i\) (negative!).</li>
 <li>Check the arrow on the figure: Final 2024's arrow points against the current.</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Pulse of height V, length t<sub>p</sub>, measured at t &gt; t<sub>p</sub></span><span class="big">i(t) = (V/R)(1 − e<sup>−t<sub>p</sub>/τ</sup>) · e<sup>−(t − t<sub>p</sub>)/τ</sup></span></div>
-<div class="f"><span class="n">When does X cross zero (start and end have opposite signs)?</span>0 = X<sub>end</sub> + (X<sub>start</sub> − X<sub>end</sub>)e<sup>−Δt/τ</sup> → <span class="big">Δt = τ ln[(X<sub>start</sub> − X<sub>end</sub>)/(−X<sub>end</sub>)]</span></div>
-<div class="ex"><span class="t">Worked: Final 2024 Q1b</span><br>5 V for 100 μs, R1 = 1200, R2 = 15 Ω, L = 100 mH. τ = 0.1/1215 = 82.3 μs.<br>i(100 μs) = (5/1215)(1 − e<sup>−1.215</sup>) = 2.894 mA<br>i(200 μs) = 2.894 e<sup>−1.215</sup> = 0.859 mA → with the drawn arrow: <b>I = −0.859 mA</b></div>
+<div class="f"><span class="n">Pulse of height V, length \(t_p\), measured at \(t&gt;t_p\)</span>
+\[i(t)=\frac{V}{R}\left(1-e^{-t_p/\tau}\right)e^{-(t-t_p)/\tau}\]</div>
+<div class="f"><span class="n">When does X cross zero (start and end have opposite signs)?</span>
+\[0=X_\text{end}+(X_\text{start}-X_\text{end})\,e^{-\Delta t/\tau}\quad\Longrightarrow\quad\Delta t=\tau\ln\frac{X_\text{start}-X_\text{end}}{-X_\text{end}}\]</div>
+<div class="ex"><span class="t">Worked: Final 2024 Q1b</span><br>5 V for 100 μs, R1 = 1200, R2 = 15 Ω, L = 100 mH. \(\tau = 0.1/1215 = 82.3\) μs.<br>i(100 μs) = (5/1215)(1 − \(e^{-1.215}\)) = 2.894 mA<br>i(200 μs) = 2.894 \(e^{-1.215}\) = 0.859 mA → with the drawn arrow: <b>I = −0.859 mA</b></div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Resit 2025 Q1b</span><br>2 V for 50 μs, same R and L. i(50) = (2/1215)(1 − e<sup>−0.6075</sup>) = 0.750 mA. i(100) = 0.750 e<sup>−0.6075</sup> = 0.408 mA.<br>V1 = 0 now: <b>e<sub>2</sub> = −1200 × 0.408 mA = −0.490 V</b></div>
-<div class="ex"><span class="t">Worked: a step to a negative value (zero crossing)</span><br>RC with R = 4.7 kΩ, C = 220 nF: τ = 1.034 ms. 3 V → −1 V at 2 ms.<br>e<sub>2</sub> = −1 + 4e<sup>−Δt/τ</sup>. At 2.5 ms: 1.466 V. Zero at Δt = τ ln 4 = 1.434 ms → t = 3.433 ms.</div>
+<div class="ex"><span class="t">Worked: Resit 2025 Q1b</span><br>2 V for 50 μs, same R and L. \(i(50) = (2/1215)(1 - e^{-0.6075}) = 0.750\) mA. \(i(100) = 0.750 e^{-0.6075} = 0.408\) mA.<br>V1 = 0 now: <b>\(e_{2} = -1200 \times 0.408\) mA = −0.490 V</b></div>
+<div class="ex"><span class="t">Worked: a step to a negative value (zero crossing)</span><br>RC with R = 4.7 kΩ, C = 220 nF: \(\tau = 1.034\) ms. 3 V → −1 V at 2 ms.<br>\(e_{2} = -1 + 4e^{-\Delta t/\tau}\). At 2.5 ms: 1.466 V. Zero at \(\Delta t = \tau \ln 4 = 1.434\) ms → t = 3.433 ms.</div>
 <div class="trap"><b class="h">Traps</b> · Stage 2 starts from the stage-1 end value, not from the peak V/R. · After the pulse the source is 0 V but current still flows: node voltages can be negative. · Use the arrow on the figure for the sign; say the direction in words too.</div>
 </div>
 </div>
@@ -365,27 +387,31 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <section class="sec">
 <div class="head"><span class="code">1F</span><div><h2>Impedance and admittance</h2><div class="where">Q1 (c) or (d) · 20% · every paper · Topic 11 · about 6 minutes</div></div></div>
 <div class="spot">
-<div class="grid2"><div class="fig"><img src="../img/papers/f2025-1d.png"><div class="cap">Final 2025 Q1d: R1 + L + (R2 ∥ C)</div></div><div class="fig"><img src="../img/papers/f2024-1c.png"><div class="cap">Final 2024 Q1c: C1 ∥ (R2 + C2), formula</div></div></div>
-<div class="cues"><p><b>Spot it:</b> "magnitude and phase angle of the impedance Z", "admittance Y", "write a formula for Z<sub>12</sub>(jω)", "frequency at which real and imaginary parts are equal".</p>
+<div class="grid2"><div class="fig"><img src="../img/papers/f2025-1d.png"><div class="cap">Final 2025 Q1d: \(R_{1} + L + (R_{2} \parallel C)\)</div></div><div class="fig"><img src="../img/papers/f2024-1c.png"><div class="cap">Final 2024 Q1c: \(C_{1} \parallel (R_{2} + C_{2})\), formula</div></div></div>
+<div class="cues"><p><b>Spot it:</b> "magnitude and phase angle of the impedance Z", "admittance Y", "write a formula for \(Z_{12}(j\omega )\)", "frequency at which real and imaginary parts are equal".</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>ω = 2πf (rad/s).</li>
-<li>Each element: Z<sub>R</sub> = R, Z<sub>L</sub> = jωL, Z<sub>C</sub> = 1/(jωC) = −j/(ωC).</li>
-<li>Series add, parallel 1 ÷ (1/Z<sub>1</sub> + 1/Z<sub>2</sub>). Type it in complex mode in one line.</li>
-<li>Convert to r∠θ. Give |Z| in Ω and θ in rad and °.</li>
-<li>Admittance: |Y| = 1/|Z| in S, ∠Y = −∠Z.</li>
+<li>\(\omega = 2\pi f\) (rad/s).</li>
+<li>Each element: \(Z_{R} = R\), \(Z_{L} = j\omega L\), \(Z_{C} = 1/(j\omega C) = -j/(\omega C)\).</li>
+<li>Series add, parallel \(1 \div (1/Z_{1} + 1/Z_{2})\). Type it in complex mode in one line.</li>
+<li>Convert to \(r\angle \theta\). Give |Z| in Ω and \(\theta\) in rad and °.</li>
+<li>Admittance: |Y| = 1/|Z| in S, \(\angle Y = -\angle Z\).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Ready-made formulas</span>Series R, L, C: <b>Z = R + j(ωL − 1/(ωC))</b>, |Z| = √(R² + X²), θ = tan⁻¹(X/R)<br>R ∥ C: <b>Z = R/(1 + jωRC)</b> · R ∥ L: Z = jωLR/(R + jωL)<br>C<sub>1</sub> ∥ (R<sub>2</sub> + C<sub>2</sub>): <b>Z<sub>12</sub> = (1 + jωR<sub>2</sub>C<sub>2</sub>) / [jω(C<sub>1</sub>+C<sub>2</sub>) − ω²R<sub>2</sub>C<sub>1</sub>C<sub>2</sub>]</b><br>Its admittance: <b>Y<sub>12</sub> = jωC<sub>1</sub> + jωC<sub>2</sub>/(1 + jωR<sub>2</sub>C<sub>2</sub>)</b> (admittances in parallel add)<br>R + L with |Re| = |Im|: ωL = R → <b>f = R/(2πL)</b>, then |Z| = R√2, θ = 0.785 rad (45°)</div>
-<div class="ex"><span class="t">Worked: Final 2025 Q1d (official 6.35 Ω, 19.0°)</span><br>ω = 6283. jωL = j2.702. Z<sub>C</sub> = −j0.6316. R2 ∥ C = 0.0029 − j0.6316.<br>Z = 6.003 + j2.070 → <b>6.35 Ω, 0.332 rad (19.0°)</b>, inductive.</div>
+<div class="f"><span class="n">Ready-made formulas</span>Series R, L, C:
+\[Z=R+j\left(\omega L-\frac{1}{\omega C}\right),\quad |Z|=\sqrt{R^2+X^2},\quad \theta=\tan^{-1}\frac{X}{R}\]
+\(R\parallel C\): \(Z=\dfrac{R}{1+j\omega RC}\) · \(R\parallel L\): \(Z=\dfrac{j\omega LR}{R+j\omega L}\)<br>\(C_1\parallel(R_2+C_2)\):
+\[Z_{12}=\frac{1+j\omega R_2C_2}{j\omega(C_1+C_2)-\omega^2R_2C_1C_2},\qquad Y_{12}=j\omega C_1+\frac{j\omega C_2}{1+j\omega R_2C_2}\]
+R + L with |Re| = |Im|: \(\omega L=R\Rightarrow f=\dfrac{R}{2\pi L}\), then \(|Z|=R\sqrt2\), \(\theta=0.785\) rad (45°)</div>
+<div class="ex"><span class="t">Worked: Final 2025 Q1d (official 6.35 Ω, 19.0°)</span><br>\(\omega = 6283\). \(j\omega L = j2.702\). \(Z_{C} = -j0.6316\). \(R_{2} \parallel C = 0.0029 - j0.6316\).<br>Z = 6.003 + j2.070 → <b>6.35 Ω, 0.332 rad (19.0°)</b>, inductive.</div>
 </div>
 <div>
 <table>
 <tr><th>Paper</th><th>Network, f</th><th>Answer</th></tr>
-<tr><td>Final 2025 Q1d</td><td>6 Ω + 430 μH + (137 Ω ∥ 252 μF), 1 kHz</td><td class="a">6.35 Ω, 0.332 rad (19.0°) <span class="off">official</span></td></tr>
-<tr><td>Final 2024 Q1c</td><td>C1 ∥ (R2 + C2)</td><td class="a">formula above</td></tr>
+<tr><td>Final 2025 Q1d</td><td>6 Ω + 430 μH + (137 Ω \(\parallel 252\) μF), 1 kHz</td><td class="a">6.35 Ω, 0.332 rad (19.0°) <span class="off">official</span></td></tr>
+<tr><td>Final 2024 Q1c</td><td>\(C_{1} \parallel (R_{2} + C_{2})\)</td><td class="a">formula above</td></tr>
 <tr><td>Resit 2025 Q1c</td><td>same, admittance</td><td class="a">Y12 formula above</td></tr>
 <tr><td>Final 2022 Q1d</td><td>40 Ω + 18 mH, 1 kHz</td><td class="a">120.0 Ω, 1.231 rad (70.5°)</td></tr>
 <tr><td>Resit 2023 Q1d</td><td>40 Ω + 18 mH, Re = Im</td><td class="a">353.7 Hz, 56.57 Ω, 0.785 rad</td></tr>
@@ -393,10 +419,10 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <tr><td>Resit 2022 Q1d</td><td>40 Ω + 18 mH + 82 nF, 4 kHz</td><td class="a">51.75 Ω, −0.687 rad (−39.4°)</td></tr>
 <tr><td>Resit 2021 Q1d</td><td>Y of 4700 Ω + 10 mH + 100 pF, 200 kHz</td><td class="a">151.9 μS, −0.776 rad (−44.4°)</td></tr>
 <tr><td>HW3 Q1a</td><td>1800 Ω + 2200 pF, 50 kHz</td><td class="a">2309 Ω, −0.677 rad</td></tr>
-<tr><td>HW3 Q1b</td><td>1500 Ω ∥ 3300 pF, 25 kHz</td><td class="a">1184 Ω, −0.661 rad</td></tr>
-<tr><td>HW3 Q1c</td><td>1200 + (2200 ∥ 3300 p) + 4700 p, 30 kHz</td><td class="a">2933 Ω, −0.836 rad</td></tr>
+<tr><td>HW3 Q1b</td><td>1500 Ω \(\parallel 3300\) pF, 25 kHz</td><td class="a">1184 Ω, −0.661 rad</td></tr>
+<tr><td>HW3 Q1c</td><td>\(1200 + (2200 \parallel 3300 p) + 4700\) p, 30 kHz</td><td class="a">2933 Ω, −0.836 rad</td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · f vs ω: the question gives f in Hz, multiply by 2π. · Positive angle = inductive, negative = capacitive. · Admittance angle has the <b>opposite</b> sign. · If (°) is in the box, convert.</div>
+<div class="trap"><b class="h">Traps</b> · f vs \(\omega\): the question gives f in Hz, multiply by \(2\pi\). · Positive angle = inductive, negative = capacitive. · Admittance angle has the <b>opposite</b> sign. · If (°) is in the box, convert.</div>
 </div>
 </div>
 </section>
@@ -405,40 +431,44 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <section class="sec">
 <div class="head"><span class="code">1G</span><div><h2>AC power and maximum power transfer</h2><div class="where">Q1 (a) or (d) · 20% · most papers · Topic 12 · about 7 minutes</div></div></div>
 <div class="spot">
-<div class="grid2"><div class="fig"><img src="../img/papers/f2022-1a.png"><div class="cap">Final 2022 Q1a: series R + L load</div></div><div class="fig"><img src="../img/papers/f2024-1d.png"><div class="cap">Final 2024 Q1d: choose Cs for max power</div></div></div>
+<div class="grid2"><div class="fig"><img src="../img/papers/f2022-1a.png"><div class="cap">Final 2022 Q1a: series R + L load</div></div><div class="fig"><img src="../img/papers/f2024-1d.png"><div class="cap">Final 2024 Q1d: choose Cs for \(\max\) power</div></div></div>
 <div class="cues"><p><b>Spot it:</b> "average steady state power dissipated in the load", "Vm = 325 V, f = 50 Hz", "value of Cs for which maximum power is transferred", "maximum power".</p>
 <h3>Recipe: average power</h3>
 <ol class="recipe">
 <li>Z of everything in the loop (source R included).</li>
-<li>|I| = V<sub>m</sub>/|Z<sub>total</sub>| (peak).</li>
-<li>Series load: P = ½|I|²R<sub>load</sub>. Parallel load: find |V<sub>load</sub>|, P = ½|V|²/R.</li>
+<li>\(|I| = V_{m}/|Z_\text{total}|\) (peak).</li>
+<li>Series load: \(P = \tfrac12 |I|^2R_\text{load}\). Parallel load: find \(|V_\text{load}|\), P = ½|V|²/R.</li>
 </ol>
 <h3>Recipe: maximum power</h3>
 <ol class="recipe">
-<li>If you can choose everything: Z<sub>L</sub> = Z<sub>S</sub>* (same R, opposite X).</li>
+<li>If you can choose everything: \(Z_{L} = Z_{S}\)* (same R, opposite X).</li>
 <li>If only a C (or L) is free: make the <b>total reactance zero</b>.</li>
-<li>P<sub>max</sub> = |E|²/(8R<sub>S</sub>) when R<sub>L</sub> = R<sub>S</sub> (E peak).</li>
+<li>\(P_\text{max} = |E|^2/(8R_{S})\) when \(R_{L} = R_{S}\) (E peak).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Average power</span><span class="big">P = ½ V<sub>m</sub> I<sub>m</sub> cos θ = ½|I|²R = ½|V|²/R</span> &nbsp; (peak values) · L and C: P = 0</div>
-<div class="f"><span class="n">Cancel a series L with a series C</span><span class="big">C<sub>s</sub> = 1/(ω²L)</span> &nbsp;·&nbsp; then P<sub>max</sub> = ½(E/(R<sub>s</sub>+R<sub>L</sub>))²R<sub>L</sub> = E²/(8R) if R<sub>s</sub> = R<sub>L</sub> = R</div>
-<div class="f"><span class="n">Peak instantaneous power (HW3 Q1d)</span>p<sub>peak</sub> = ½V<sub>m</sub>I<sub>m</sub>(1 + cos θ), θ = angle of the load</div>
-<div class="ex"><span class="t">Worked: Final 2022 Q1a</span><br>325 V peak, 50 Hz, Rs = 10 Ω, load 100 Ω + 500 mH. ωL = 157.1 Ω.<br>|Z| = |110 + j157.1| = 191.8 Ω → |I| = 1.695 A → <b>P = ½ × 1.695² × 100 = 143.6 W</b></div>
-<div class="ex"><span class="t">Worked: Resit 2023 Q1a (parallel load)</span><br>Rs = 10 Ω, load 100 Ω ∥ 220 μF: Z<sub>C</sub> = −j14.47, Z<sub>load</sub> = 2.051 − j14.17.<br>|V<sub>A</sub>| = 325 × 14.32/18.60 = 250.2 V → <b>P = ½ × 250.2²/100 = 312.9 W</b></div>
+<div class="f"><span class="n">Average power (peak values)</span>
+\[P=\tfrac12V_mI_m\cos\theta=\tfrac12|I|^2R=\frac{|V|^2}{2R}\]
+L and C: \(P=0\)</div>
+<div class="f"><span class="n">Cancel a series L with a series C</span>
+\[C_s=\frac{1}{\omega^2L},\qquad P_\text{max}=\frac12\left(\frac{E}{R_s+R_L}\right)^2R_L=\frac{E^2}{8R}\ \text{ if } R_s=R_L=R\]</div>
+<div class="f"><span class="n">Peak instantaneous power (HW3 Q1d)</span>
+\[p_\text{peak}=\tfrac12V_mI_m\left(1+\cos\theta\right),\qquad\theta=\text{angle of the load}\]</div>
+<div class="ex"><span class="t">Worked: Final 2022 Q1a</span><br>325 V peak, 50 Hz, Rs = 10 Ω, load 100 Ω + 500 mH. \(\omega L = 157.1\) Ω.<br>|Z| = |110 + j157.1| = 191.8 Ω → |I| = 1.695 A → <b>P = ½ × 1.695² × 100 = 143.6 W</b></div>
+<div class="ex"><span class="t">Worked: Resit 2023 Q1a (parallel load)</span><br>Rs = 10 Ω, load 100 Ω \(\parallel 220\) μF: \(Z_{C} = -j14.47\), \(Z_\text{load} = 2.051 - j14.17\).<br>\(|V_{A}| = 325 \times 14.32/18.60 = 250.2\) V → <b>P = ½ × 250.2²/100 = 312.9 W</b></div>
 </div>
 <div>
 <table>
 <tr><th>Paper</th><th>What</th><th>Answer</th></tr>
 <tr><td>Final 2022 Q1a</td><td>325 V, 10 Ω, 100 Ω + 0.5 H</td><td class="a">143.6 W</td></tr>
-<tr><td>Resit 2023 Q1a</td><td>325 V, 10 Ω, 100 Ω ∥ 220 μF</td><td class="a">312.9 W</td></tr>
+<tr><td>Resit 2023 Q1a</td><td>325 V, 10 Ω, 100 Ω \(\parallel 220\) μF</td><td class="a">312.9 W</td></tr>
 <tr><td>Final 2024 Q1d</td><td>Cs for 50 Ω + 1 mH, 10 kHz</td><td class="a">253.3 nF</td></tr>
 <tr><td>Resit 2025 Q1d</td><td>Cs for 50 Ω + 18 mH, 2 V</td><td class="a">14.07 nF, 10 mW</td></tr>
 <tr><td>HW3 Q1d</td><td>1 Vpp, 10 kHz, load C3 + R4</td><td class="a">avg 10.1 μW, peak 24.6 μW</td></tr>
 <tr><td>HW4 Q1a</td><td>transformer 5:1 + Cs</td><td class="a">6.23 μF, 125 μW (see 1H)</td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · <b>The ½</b> with peak values. 230 V rms = 325 V peak: no ½ with rms. · "1 Vpp" = 0.5 V peak. · The source resistance is part of |Z<sub>total</sub>| but its power is not "in the load". · Max power is Z<sub>L</sub> = Z<sub>S</sub>*, not Z<sub>S</sub>.</div>
+<div class="trap"><b class="h">Traps</b> · <b>The ½</b> with peak values. 230 V rms = 325 V peak: no ½ with rms. · "1 Vpp" = 0.5 V peak. · The source resistance is part of \(|Z_\text{total}|\) but its power is not "in the load". · Max power is \(Z_{L} = Z_{S}\)*, not \(Z_{S}\).</div>
 </div>
 </div>
 </section>
@@ -452,21 +482,22 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <h3>Recipe</h3>
 <ol class="recipe">
 <li>n = N1/N2.</li>
-<li><b>No Rs on the primary:</b> |V<sub>2</sub>| = |V<sub>1</sub>|/n. Solve the secondary on its own.</li>
-<li><b>Rs on the primary:</b> reflect the load: Z' = n²Z<sub>L</sub>. Solve the primary. Then |V<sub>2</sub>| = |V<sub>1</sub>|/n.</li>
+<li><b>No Rs on the primary:</b> \(|V_{2}| = |V_{1}|/n\). Solve the secondary on its own.</li>
+<li><b>Rs on the primary:</b> reflect the load: \(Z' = n^2Z_{L}\). Solve the primary. Then \(|V_{2}| = |V_{1}|/n\).</li>
 <li>Power is the same on both sides (lossless).</li>
-<li>Turns ratio for max power: n = √(R<sub>s</sub>/R<sub>L</sub>).</li>
+<li>Turns ratio for \(\max\) power: \(n = \sqrt{R_{s}/R_{L}}\).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">The three facts</span><span class="big">V<sub>1</sub>/V<sub>2</sub> = n &nbsp;·&nbsp; Z<sub>in</sub> = n²Z<sub>L</sub> &nbsp;·&nbsp; n = √(R<sub>s</sub>/R<sub>L</sub>) for max power</span></div>
-<div class="ex"><span class="t">Worked: Final 2023 Q1a</span><br>325 V peak, n = 65, load 100 Ω + 500 mH at 50 Hz.<br>|V<sub>2</sub>| = 5 V. |Z| = |100 + j157.1| = 186.2 Ω. |I| = 26.85 mA.<br><b>P = ½ × 0.02685² × 100 = 36.05 mW</b></div>
+<div class="f"><span class="n">The three facts</span>
+\[\frac{V_1}{V_2}=n,\qquad Z_\text{in}=n^2Z_L,\qquad n=\sqrt{\frac{R_s}{R_L}}\ \text{for max power}\]</div>
+<div class="ex"><span class="t">Worked: Final 2023 Q1a</span><br>325 V peak, n = 65, load 100 Ω + 500 mH at 50 Hz.<br>\(|V_{2}| = 5\) V. |Z| = |100 + j157.1| = 186.2 Ω. |I| = 26.85 mA.<br><b>P = ½ × 0.02685² × 100 = 36.05 mW</b></div>
 <div class="ex"><span class="t">Worked: Final 2021 Q1a (a hidden match)</span><br>Rs = 1000 Ω, n = 1000/100 = 10, RL = 10 Ω → reflected 100 × 10 = 1000 Ω = Rs.<br>Primary gets half of 1 V: 0.5 V peak → <b>P = ½ × 0.5²/1000 = 125 μW</b>. Resit 2022 asks for P in Rs: also 125 μW.</div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Final 2025 Q1c (official 1.25)</span><br>Rs = 50 Ω, RL = 32 Ω: n = √(50/32) = <b>1.25</b></div>
-<div class="ex"><span class="t">Worked: HW4 Q1a (transformer + Cs)</span><br>n = 5, load 40 Ω + 1 μH at 12.75 kHz → reflected 1000 + j2.003 Ω = Rs already.<br>Cancel j2.003 with Cs: <b>C<sub>s</sub> = 1/(ω × 2.003) = 6.23 μF</b>, P<sub>max</sub> = 1/(8 × 1000) = <b>125 μW</b></div>
+<div class="ex"><span class="t">Worked: Final 2025 Q1c (official 1.25)</span><br>Rs = 50 Ω, RL = 32 Ω: \(n = \sqrt{50/32}\) = <b>1.25</b></div>
+<div class="ex"><span class="t">Worked: HW4 Q1a (transformer + Cs)</span><br>n = 5, load 40 Ω + 1 μH at 12.75 kHz → reflected 1000 + j2.003 Ω = Rs already.<br>Cancel j2.003 with Cs: <b>\(C_{s} = 1/(\omega \times 2.003) = 6.23\) μF</b>, \(P_\text{max} = 1/(8 \times 1000)\) = <b>125 μW</b></div>
 <table>
 <tr><th>Paper</th><th>Answer</th></tr>
 <tr><td>Final 2025 Q1c</td><td class="a">n = 1.25 <span class="off">official</span></td></tr>
@@ -484,37 +515,39 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <section class="sec">
 <div class="head"><span class="code">1I</span><div><h2>Q1e: op-amp low-pass (and its high-pass cousin)</h2><div class="where">Q1 (e) · 20% · Finals 2023, 2022, 2021, Resits 2024, 2023, 2022, 2021 · Topic 15 §2 · about 7 minutes</div></div></div>
 <div class="spot">
-<div class="grid2"><div class="fig"><img src="../img/papers/f2023-1e.png"><div class="cap">Inverting low-pass: R2 in, R4 ∥ C3 feedback</div></div><div class="fig"><img src="../img/papers/r2021-1e.png"><div class="cap">Resit 2021 Q1e: C2 into + input (high-pass), gain 1 + R5/R4</div></div></div>
-<div class="cues"><p><b>Spot it:</b> op amp, a resistor in, <b>R and C in parallel</b> in the feedback. "dc voltage gain (in dB) and 3 dB bandwidth", or "steady-state V<sub>out</sub>(t) when V1 = A cos(2πft)".</p>
+<div class="grid2"><div class="fig"><img src="../img/papers/f2023-1e.png"><div class="cap">Inverting low-pass: R2 in, \(R_{4} \parallel C_{3}\) feedback</div></div><div class="fig"><img src="../img/papers/r2021-1e.png"><div class="cap">Resit 2021 Q1e: C2 into + input (high-pass), gain 1 + R5/R4</div></div></div>
+<div class="cues"><p><b>Spot it:</b> op amp, a resistor in, <b>R and C in parallel</b> in the feedback. "dc voltage gain (in dB) and 3 dB bandwidth", or "steady-state \(V_\text{out}(t)\) when \(V_{1} = A \cos\)(2πft)".</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>H = −(R<sub>4</sub>/R<sub>2</sub>) ÷ (1 + jωR<sub>4</sub>C<sub>3</sub>).</li>
-<li>dc gain: R<sub>4</sub>/R<sub>2</sub>, in dB: 20 log<sub>10</sub>(R<sub>4</sub>/R<sub>2</sub>). Say "inverting".</li>
-<li>3 dB bandwidth: f = 1/(2πR<sub>4</sub>C<sub>3</sub>).</li>
-<li>V<sub>out</sub>(t): x = ωR<sub>4</sub>C<sub>3</sub>. |H| = (R<sub>4</sub>/R<sub>2</sub>)/√(1+x²). Phase = π − tan⁻¹x.</li>
-<li>V<sub>out</sub> = A|H| cos(ωt + π − tan⁻¹x) (sin in → sin out).</li>
+<li>\(H = -(R_{4}/R_{2}) \div (1 + j\omega R_{4}C_{3})\).</li>
+<li>dc gain: \(R_{4}/R_{2}\), in dB: \(20 \log _{10}(R_{4}/R_{2})\). Say "inverting".</li>
+<li>3 dB bandwidth: \(f = 1/(2\pi R_{4}C_{3})\).</li>
+<li>\(V_\text{out}(t)\): \(x = \omega R_{4}C_{3}\). \(|H| = (R_{4}/R_{2})/\sqrt{1+x^2}\). Phase \(= \pi - \tan ^{-1}x\).</li>
+<li>\(V_\text{out} = A|H| \cos (\omega t + \pi - \tan ^{-1}x)\) (sin in → \(\sin\) out).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Inverting low-pass</span><span class="big">H = −(R<sub>4</sub>/R<sub>2</sub>)/(1 + jωR<sub>4</sub>C<sub>3</sub>)</span> · f<sub>3dB</sub> = 1/(2πR<sub>4</sub>C<sub>3</sub>) · phase = π − tan⁻¹(ωR<sub>4</sub>C<sub>3</sub>)</div>
-<div class="f"><span class="n">High-pass into non-inverting (Resit 2021 Q1e)</span><span class="big">H = [jωC<sub>2</sub>R<sub>3</sub>/(1 + jωC<sub>2</sub>R<sub>3</sub>)] × (1 + R<sub>5</sub>/R<sub>4</sub>)</span> · phase = π/2 − tan⁻¹(ωC<sub>2</sub>R<sub>3</sub>)</div>
-<div class="ex"><span class="t">Worked: Final 2022 Q1e</span><br>A = 50 mV, R2 = 10 kΩ, C3 = 10 pF, R4 = 330 kΩ, f = 50 kHz.<br>x = 2π·50k·330k·10p = 1.037. |H| = 33/1.441 = 22.91. Phase = π − 0.804 = 2.338 rad.<br><b>V<sub>out</sub>(t) = 1.146 cos(2π·50 000 t + 2.338) V</b></div>
+<div class="f"><span class="n">Inverting low-pass</span>
+\[H=\frac{-R_4/R_2}{1+j\omega R_4C_3},\qquad f_\text{3dB}=\frac{1}{2\pi R_4C_3},\qquad \angle H=\pi-\tan^{-1}(\omega R_4C_3)\]</div>
+<div class="f"><span class="n">High-pass into non-inverting (Resit 2021 Q1e)</span>
+\[H=\frac{j\omega C_2R_3}{1+j\omega C_2R_3}\left(1+\frac{R_5}{R_4}\right),\qquad \angle H=\frac{\pi}{2}-\tan^{-1}(\omega C_2R_3)\]</div>
+<div class="ex"><span class="t">Worked: Final 2022 Q1e</span><br>A = 50 mV, R2 = 10 kΩ, C3 = 10 pF, R4 = 330 kΩ, f = 50 kHz.<br>\(x = 2\pi \cdot 50k\cdot 330k\cdot 10p = 1.037\). |H| = 33/1.441 = 22.91. Phase \(= \pi - 0.804 = 2.338\) rad.<br><b>\(V_\text{out}(t) = 1.146 \cos (2\pi \cdot 50\,000 t + 2.338)\) V</b></div>
 </div>
 <div>
 <table>
 <tr><th>Paper</th><th>Values</th><th>Answer</th></tr>
 <tr><td>Final 2023 Q1e</td><td>10k, 10p, 100k</td><td class="a">20 dB, 159.2 kHz</td></tr>
 <tr><td>Resit 2024 Q1e</td><td>22k, 100p, 180k</td><td class="a">18.26 dB, 8.84 kHz</td></tr>
-<tr><td>Final 2022 Q1e</td><td>50 mV, 10k, 10p, 330k, 50 kHz</td><td class="a">1.146 cos(…+2.338) V</td></tr>
-<tr><td>Resit 2023 Q1e</td><td>100 mV, 4.7k, 12p, 33k, 400 kHz</td><td class="a">0.498 cos(…+2.359) V</td></tr>
-<tr><td>Final 2021 Q1e</td><td>1 V sin, 1k, 2000p, 4k, 30 kHz</td><td class="a">2.211 sin(…+2.156) V</td></tr>
-<tr><td>Resit 2022 Q1e</td><td>2 V, 3.3k, 2200p, 8.2k, 10 kHz</td><td class="a">3.288 cos(…+2.294) V</td></tr>
-<tr><td>Resit 2021 Q1e</td><td>HP: 1 V, 2000p, 3k, 4k, 5k, 10 kHz</td><td class="a">0.794 cos(…+1.210) V</td></tr>
-<tr><td>HW4 Q2</td><td>R–L in, 2.2k ∥ 2200p</td><td class="a">1.833, 32.88 kHz (see 2E)</td></tr>
+<tr><td>Final 2022 Q1e</td><td>50 mV, 10k, 10p, 330k, 50 kHz</td><td class="a">\(1.146 \cos (\dots +2.338)\) V</td></tr>
+<tr><td>Resit 2023 Q1e</td><td>100 mV, 4.7k, 12p, 33k, 400 kHz</td><td class="a">\(0.498 \cos (\dots +2.359)\) V</td></tr>
+<tr><td>Final 2021 Q1e</td><td>\(1 V \sin\), 1k, 2000p, 4k, 30 kHz</td><td class="a">\(2.211 \sin (\dots +2.156)\) V</td></tr>
+<tr><td>Resit 2022 Q1e</td><td>2 V, 3.3k, 2200p, 8.2k, 10 kHz</td><td class="a">\(3.288 \cos (\dots +2.294)\) V</td></tr>
+<tr><td>Resit 2021 Q1e</td><td>HP: 1 V, 2000p, 3k, 4k, 5k, 10 kHz</td><td class="a">\(0.794 \cos (\dots +1.210)\) V</td></tr>
+<tr><td>HW4 Q2</td><td>R–L in, \(2.2k \parallel 2200p\)</td><td class="a">1.833, 32.88 kHz (see 2E)</td></tr>
 </table>
 <p class="small">Notice: Final 2022 and Resit 2023 put f right at the corner, so the phase is almost exactly 135° (2.356 rad).</p>
-<div class="trap"><b class="h">Traps</b> · The minus sign is a phase of π, not a negative amplitude: write +π in the phase. · dB of the dc gain uses the size (10 → 20 dB). · ω = 2πf inside x.</div>
+<div class="trap"><b class="h">Traps</b> · The minus sign is a phase of \(\pi\), not a negative amplitude: write \(+\pi\) in the phase. · dB of the dc gain uses the size (10 → 20 dB). \(\cdot \omega = 2\pi f\) inside x.</div>
 </div>
 </div>
 </section>
@@ -526,29 +559,33 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="grid3"><div class="fig"><img src="../img/papers/f2024-1e.png"><div class="cap">Diode gate (Final 2024 Q1e)</div></div><div class="fig"><img src="../img/papers/f2023-1d.png"><div class="cap">Two-diode clipper (Final 2023 Q1d)</div></div><div class="fig"><img src="../img/papers/f2025-1e.png"><div class="cap">Transformer + bridge (Final 2025 Q1e)</div></div></div>
 <div class="cues"><h3>Recipe: any diode at dc</h3>
 <ol class="recipe">
-<li><b>Guess ON</b>: replace the diode by its drop V<sub>f</sub> (0 if "ideal").</li>
+<li><b>Guess ON</b>: replace the diode by its drop \(V_{f}\) (0 if "ideal").</li>
 <li>Solve. Is the current in the arrow's direction (≥ 0)? Yes: done.</li>
 <li>No: <b>OFF</b> (open circuit). Solve again.</li>
-<li>Several diodes: the one with the lowest turn-on level (battery + V<sub>f</sub>) wins.</li>
+<li>Several diodes: the one with the lowest turn-on level (battery \(+ V_{f}\)) wins.</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Diode gate (V<sub>DD</sub> through R<sub>L</sub> to node 3, diode from 3 to V<sub>A</sub>)</span>V<sub>A</sub> low: <b>e<sub>3</sub> = V<sub>A</sub> + V<sub>f</sub></b> (check (V<sub>DD</sub> − e<sub>3</sub>)/R<sub>L</sub> &gt; 0) · V<sub>A</sub> high: diode OFF, <b>e<sub>3</sub> = V<sub>DD</sub></b></div>
-<div class="f"><span class="n">Two-diode clipper (ideal diodes)</span><span class="big">V<sub>max</sub> = min(A, V<sub>dc1</sub>) · V<sub>min</sub> = max(−A, −V<sub>dc2</sub>)</span> &nbsp; (add V<sub>th</sub> to each level for real diodes)</div>
-<div class="f"><span class="n">Transformer + bridge, no load</span><span class="big">V<sub>out</sub> = V<sub>peak</sub>/n − 2V<sub>th</sub></span></div>
+<div class="f"><span class="n">Diode gate (\(V_{DD}\) through \(R_L\) to node 3, diode from 3 to \(V_A\))</span>
+\(V_A\) low: \(e_3=V_A+V_f\) (check \((V_{DD}-e_3)/R_L&gt;0\)) · \(V_A\) high: diode OFF, \(e_3=V_{DD}\)</div>
+<div class="f"><span class="n">Two-diode clipper (ideal diodes)</span>
+\[V_\text{max}=\min(A,\ V_\text{dc1}),\qquad V_\text{min}=\max(-A,\ -V_\text{dc2})\]
+Add \(V_\text{th}\) to each level for real diodes.</div>
+<div class="f"><span class="n">Transformer + bridge, no load</span>
+\[V_\text{out}=\frac{V_\text{peak}}{n}-2V_\text{th}\]</div>
 </div>
 <div>
 <table>
 <tr><th>Paper</th><th>Values</th><th>Answer</th></tr>
 <tr><td>Final 2024 Q1e</td><td>VDD 5, RL 10k, Vf 0.5, VA 0.25 / 4.5</td><td class="a">0.75 V / 5 V</td></tr>
 <tr><td>Resit 2025 Q1e</td><td>VDD 5, RL 20k, Vf 0.65, VA 0.35 / 4.5</td><td class="a">1.0 V / 5 V</td></tr>
-<tr><td>Final 2023 Q1d</td><td>A 15, Vdc 3 and 4</td><td class="a">max 3 V, min −4 V</td></tr>
-<tr><td>Resit 2024 Q1d</td><td>A 1.5, Vdc 0.7 and 0.7</td><td class="a">max 0.7 V, min −0.7 V</td></tr>
+<tr><td>Final 2023 Q1d</td><td>A 15, Vdc 3 and 4</td><td class="a">\(\max 3\) V, \(\min -4\) V</td></tr>
+<tr><td>Resit 2024 Q1d</td><td>A 1.5, Vdc 0.7 and 0.7</td><td class="a">\(\max 0.7\) V, \(\min -0.7\) V</td></tr>
 <tr><td>Final 2025 Q1e</td><td>230 V, 23:1, Vth 0.7</td><td class="a">8.6 V <span class="off">official</span></td></tr>
 <tr><td>HW4 Q1b</td><td>5 V, 1k, VA 3, VB 4, Vth 0.7</td><td class="a">I = 1.3 mA</td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · A diode with exactly zero current is "on the edge": ON and OFF give the same answer. · "Ideal" means V<sub>th</sub> = 0. · Bridge: <b>two</b> diode drops. · Final 2025's "peak-peak 8.6 V" is really the peak: write 8.6 V and say why.</div>
+<div class="trap"><b class="h">Traps</b> · A diode with exactly zero current is "on the edge": ON and OFF give the same answer. · "Ideal" means \(V_\text{th} = 0\). · Bridge: <b>two</b> diode drops. · Final 2025's "peak-peak 8.6 V" is really the peak: write 8.6 V and say why.</div>
 </div>
 </div>
 </section>
@@ -561,37 +598,39 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <h3>The four parts, every year</h3>
 <table>
 <tr><th>Part</th><th>Marks</th><th>How</th></tr>
-<tr><td>(a) H(ω) "symbols only"</td><td>30–50%</td><td>find the family on 2B–2E, copy its formula, show one line of where it comes from</td></tr>
+<tr><td>\((a) H(\omega )\) "symbols only"</td><td>30–50%</td><td>find the family on 2B–2E, copy its formula, show one line of where it comes from</td></tr>
 <tr><td>(b) special frequency formula</td><td>10–30%</td><td>use the phase table below</td></tr>
 <tr><td>(c) the number</td><td>10–30%</td><td>put the values in</td></tr>
-<tr><td>(d) V<sub>out</sub>(t)</td><td>20–50%</td><td>the template below</td></tr>
+<tr><td>\((d) V_\text{out}(t)\)</td><td>20–50%</td><td>the template below</td></tr>
 </table>
 <h3>Show "where it comes from" in one line</h3>
 <ul>
-<li>Inverting: "virtual ground, H = −Z<sub>f</sub>/Z<sub>1</sub>".</li>
-<li>Non-inverting: "v− = v+, gain 1 + Z<sub>f</sub>/R<sub>3</sub>, times the input divider".</li>
+<li>Inverting: "virtual ground, \(H = -Z_{f}/Z_{1}\)".</li>
+<li>Non-inverting: "v− = v+, gain \(1 + Z_{f}/R_{3}\), times the input divider".</li>
 <li>Other: "KCL at node 1 and node 2, v− = v+, no input current".</li>
 </ul>
 <h3>Special-frequency conditions</h3>
 <table>
 <tr><th>The question says</th><th>Condition</th></tr>
-<tr><td>phase is <b>−90°</b> (H = 1/D)</td><td><b>Re(D) = 0</b> → solve for ω</td></tr>
-<tr><td>phase is <b>135°</b> (inverting first order)</td><td>at the corner: ωτ = 1</td></tr>
-<tr><td>phase is −45° (non-inverting low-pass)</td><td>ωτ = 1</td></tr>
-<tr><td>phase is +45° (high-pass)</td><td>ωτ = 1</td></tr>
-<tr><td>3 dB frequency</td><td>|H| = |H|<sub>max</sub>/√2. First order: ωτ = 1</td></tr>
-<tr><td>gain in dB at f</td><td>20 log<sub>10</sub>|H(2πf)|</td></tr>
+<tr><td>phase is <b>−90°</b> (H = 1/D)</td><td><b>Re(D) = 0</b> → solve for \(\omega\)</td></tr>
+<tr><td>phase is <b>135°</b> (inverting first order)</td><td>at the corner: \(\omega \tau = 1\)</td></tr>
+<tr><td>phase is −45° (non-inverting low-pass)</td><td>\(\omega \tau = 1\)</td></tr>
+<tr><td>phase is +45° (high-pass)</td><td>\(\omega \tau = 1\)</td></tr>
+<tr><td>3 dB frequency</td><td>\(|H| = |H|_\text{max}/\sqrt{2}\). First order: \(\omega \tau = 1\)</td></tr>
+<tr><td>gain in dB at f</td><td>\(20 \log _{10}|H(2\pi f)|\)</td></tr>
 </table>
-<p>f = ω/2π. Write the formula first, then the number.</p>
+<p>\(f = \omega /2\pi\). Write the formula first, then the number.</p>
 </div>
 <div>
-<h3>V<sub>out</sub>(t) template</h3>
-<div class="f"><span class="n">Input A cos(ωt + θ) → output</span><span class="big">V<sub>out</sub>(t) = A|H(ω)| cos(ωt + θ + ∠H(ω))</span><br>Sine in: keep it sine, add ∠H to its phase.<br>Two frequencies: do each one, then add the two time functions.</div>
+<h3>\(V_\text{out}(t)\) template</h3>
+<div class="f"><span class="n">Input \(A\cos(\omega t+\theta)\) → output</span>
+\[V_\text{out}(t)=A\,|H(\omega)|\cos\big(\omega t+\theta+\angle H(\omega)\big)\]
+Sine in: keep it sine, add \(\angle H\) to its phase.<br>Two frequencies: do each one, then add the two time functions.</div>
 <ol class="recipe">
-<li>Read ω from the input. 2πf<sub>0</sub>t means f<sub>0</sub>. <b>πf<sub>0</sub>t means f<sub>0</sub>/2.</b> 10<sup>6</sup>t means ω = 10<sup>6</sup>.</li>
-<li>Complex mode: put the numbers into H, get r∠θ.</li>
-<li>Multiply A by r. Add θ to the input phase.</li>
-<li>Write: V<sub>out</sub>(t) = (number) cos(ω t + angle) V, angle in rad.</li>
+<li>Read \(\omega\) from the input. \(2\pi f_{0}t\) means \(f_{0}\). <b>\(\pi f_{0}t\) means \(f_{0}/2\).</b> \(10^{6}t\) means \(\omega = 10^{6}\).</li>
+<li>Complex mode: put the numbers into H, get \(r\angle \theta\).</li>
+<li>Multiply A by r. Add \(\theta\) to the input phase.</li>
+<li>Write: \(V_\text{out}(t)\) = (number) cos(ω t + angle) V, angle in rad.</li>
 </ol>
 <h3>Bode sketch checklist ("plot the gain and phase")</h3>
 <ol class="recipe">
@@ -601,7 +640,7 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <li>Phase: limits and the corner value (±45° first order, ±90° second order).</li>
 <li>Calculate 3 to 5 real points, plot them, join smoothly.</li>
 </ol>
-<div class="trap"><b class="h">Traps</b> · Values given in (c) but the formula asked in (b): give both. · If the paper gives no values (Final 2023 Q2c, d), answer with formulas only and say so. · The minus of an inverting filter = +π in the phase.</div>
+<div class="trap"><b class="h">Traps</b> · Values given in (c) but the formula asked in (b): give both. · If the paper gives no values (Final 2023 Q2c, d), answer with formulas only and say so. · The minus of an inverting filter \(= +\pi\) in the phase.</div>
 </div>
 </div>
 </section>
@@ -611,19 +650,27 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="head"><span class="code">2B</span><div><h2>Q2 families A and B</h2><div class="where">Final 2025 Q2 (official) · Final 2024 Q2 · Resit 2025 Q2 · Topic 15 §4, §5</div></div></div>
 <div class="grid2">
 <div>
-<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/f2025-2.png"><div class="cap">Family A (Final 2025 Q2): R1 in, R2 ∥ C1 at the + input; R3 to ground, R4 ∥ C2 feedback</div></div></div>
-<div class="f"><span class="n">Family A: general</span>H = [Z<sub>p</sub>/(R<sub>1</sub> + Z<sub>p</sub>)] × [1 + Z<sub>f</sub>/R<sub>3</sub>], &nbsp; Z<sub>p</sub> = R<sub>2</sub>/(1 + jωR<sub>2</sub>C<sub>1</sub>), &nbsp; Z<sub>f</sub> = R<sub>4</sub>/(1 + jωR<sub>4</sub>C<sub>2</sub>)<br><span class="big">All R equal, all C equal: H = 1/(1 + jωCR)</span><br><span class="small">Divider 1/(2 + jωCR) × gain (2 + jωCR)/(1 + jωCR): the brackets cancel.</span></div>
-<div class="ex"><span class="t">Worked: Final 2025 Q2 (official)</span><br>R = 10 kΩ, C = 470 pF: RC = 4.7 μs. V<sub>in</sub> = 5 sin(2000πt) + 10 sin(2×10<sup>6</sup>πt).<br>1 kHz: H = 0.99956∠−0.0295 · 1 MHz: H = 0.03384∠−1.537<br><b>V<sub>out</sub> = 4.998 sin(2000πt − 0.0295) + 0.3384 sin(2×10<sup>6</sup>πt − 1.537) V</b></div>
+<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/f2025-2.png"><div class="cap">Family A (Final 2025 Q2): R1 in, \(R_{2} \parallel C_{1}\) at the + input; R3 to ground, \(R_{4} \parallel C_{2}\) feedback</div></div></div>
+<div class="f"><span class="n">Family A: general</span>
+\[H=\frac{Z_p}{R_1+Z_p}\left(1+\frac{Z_f}{R_3}\right),\quad Z_p=\frac{R_2}{1+j\omega R_2C_1},\quad Z_f=\frac{R_4}{1+j\omega R_4C_2}\]
+All R equal, all C equal:
+\[H=\frac{1}{1+j\omega CR}\]
+<span class="small">Divider \(\frac{1}{2+j\omega CR}\) × gain \(\frac{2+j\omega CR}{1+j\omega CR}\): the brackets cancel.</span></div>
+<div class="ex"><span class="t">Worked: Final 2025 Q2 (official)</span><br>R = 10 kΩ, C = 470 pF: RC = 4.7 μs. \(V_\text{in} = 5 \sin (2000\pi t) + 10 \sin (2\times 10^{6}\pi t)\).<br>1 kHz: \(H = 0.99956\angle{-}0.0295 \cdot 1\) MHz: \(H = 0.03384\angle{-}1.537\)<br><b>\(V_\text{out} = 4.998 \sin (2000\pi t - 0.0295) + 0.3384 \sin (2\times 10^{6}\pi t - 1.537)\) V</b></div>
 </div>
 <div>
 <div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/f2024-2.png"><div class="cap">Family B (Final 2024 Q2): R to node 1, aR to the − input, bR feedback, C from node 1 to the output</div></div></div>
-<div class="f"><span class="n">Family B: R, aR, bR, C (inverting)</span><span class="big">H = −[b/(1+a)] ÷ [1 + jωCR(a+b)/(1+a)]</span><br>dc gain −b/(1+a) · phase 135° at the corner:<br><span class="big">f<sub>0</sub> = (1+a)/(2πCR(a+b))</span>, &nbsp;|H(f<sub>0</sub>)| = b/((1+a)√2)<br>Final 2024 (a=1, b=2): <b>H = −1/(1 + 1.5jωRC)</b>, f<sub>0</sub> = 1/(3πRC)<br>Resit 2025 (a=2, b=3): <b>H = −1/(1 + (5/3)jωRC)</b>, f<sub>0</sub> = 3/(10πRC)</div>
-<div class="ex"><span class="t">Worked: Final 2024 Q2</span><br>Derivation line: KCL at node 2 (virtual ground) gives e<sub>1</sub> = −V<sub>out</sub>/2; KCL at node 1 then gives H.<br>R = 10 kΩ, C = 1 nF: <b>f<sub>0</sub> = 1/(3π×10<sup>−5</sup>) = 10.61 kHz</b><br><b>V<sub>out</sub>(t) = 0.7071 cos(2πf<sub>0</sub>t + 2.356) V</b></div>
+<div class="f"><span class="n">Family B: R, aR, bR, C (inverting)</span>
+\[H=\frac{-\dfrac{b}{1+a}}{1+j\omega CR\,\dfrac{a+b}{1+a}}\]
+dc gain \(-b/(1+a)\) · phase 135° at the corner:
+\[f_0=\frac{1+a}{2\pi CR(a+b)},\qquad |H(f_0)|=\frac{b}{(1+a)\sqrt2}\]
+Final 2024 (a = 1, b = 2): \(H=\dfrac{-1}{1+1.5\,j\omega RC}\), \(f_0=\dfrac{1}{3\pi RC}\)<br>Resit 2025 (a = 2, b = 3): \(H=\dfrac{-1}{1+\frac53\,j\omega RC}\), \(f_0=\dfrac{3}{10\pi RC}\)</div>
+<div class="ex"><span class="t">Worked: Final 2024 Q2</span><br>Derivation line: KCL at node 2 (virtual ground) gives \(e_{1} = -V_\text{out}/2\); KCL at node 1 then gives H.<br>R = 10 kΩ, C = 1 nF: <b>\(f_{0} = 1/(3\pi \times 10^{-5}) = 10.61\) kHz</b><br><b>\(V_\text{out}(t) = 0.7071 \cos (2\pi f_{0}t + 2.356)\) V</b></div>
 <table>
 <tr><th>Paper</th><th>Answer</th></tr>
-<tr><td>Resit 2025 Q2 (R = 10k, C = 4n)</td><td class="a">f<sub>0</sub> = 2387 Hz, 0.7071 cos(2πf<sub>0</sub>t + 2.356)</td></tr>
+<tr><td>Resit 2025 Q2 (R = 10k, C = 4n)</td><td class="a">\(f_{0} = 2387\) Hz, \(0.7071 \cos (2\pi f_{0}t + 2.356)\)</td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · "R, 2R, 3R": check which resistor is which (a is between node 1 and the − input, b is the feedback). · |H(f<sub>0</sub>)| is 1/√2 only when b = 1 + a.</div>
+<div class="trap"><b class="h">Traps</b> · "R, 2R, 3R": check which resistor is which (a is between node 1 and the − input, b is the feedback). \(\cdot |H(f_{0})|\) is \(1/\sqrt{2}\) only when b = 1 + a.</div>
 </div>
 </div>
 </section>
@@ -636,25 +683,32 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="cues"><p><b>Spot it:</b> two resistors in series to the + input, a capacitor from between them back to the output, the op amp as a follower. "In terms of Z1, Z2, Z3, Z4", "phase of H is −90°".</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>Follower: V<sub>out</sub> = e<sub>2</sub>.</li>
-<li>KCL at node 2: e<sub>1</sub> = V<sub>out</sub>(1 + Z<sub>2</sub>/Z<sub>4</sub>).</li>
+<li>Follower: \(V_\text{out} = e_{2}\).</li>
+<li>KCL at node 2: \(e_{1} = V_\text{out}(1 + Z_{2}/Z_{4})\).</li>
 <li>KCL at node 1 → the Z formula.</li>
-<li>Divide top and bottom by Z<sub>3</sub>Z<sub>4</sub> → the RC formula.</li>
-<li>−90°: real part of the bottom = 0 → ω<sub>0</sub>.</li>
-<li>At ω<sub>0</sub>: H = 1/(jω<sub>0</sub>C<sub>4</sub>(R<sub>1</sub>+R<sub>2</sub>)).</li>
+<li>Divide top and bottom by \(Z_{3}Z_{4}\) → the RC formula.</li>
+<li>−90°: real part of the bottom \(= 0 \to \omega _{0}\).</li>
+<li>At \(\omega _{0}\): \(H = 1/(j\omega _{0}C_{4}(R_{1}+R_{2}))\).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">(a) In impedances</span><span class="big">H = Z<sub>3</sub>Z<sub>4</sub> / [Z<sub>1</sub>Z<sub>2</sub> + Z<sub>3</sub>(Z<sub>1</sub>+Z<sub>2</sub>) + Z<sub>3</sub>Z<sub>4</sub>]</span></div>
-<div class="f"><span class="n">(b) In R and C</span><span class="big">H = 1 / [1 − ω²R<sub>1</sub>R<sub>2</sub>C<sub>3</sub>C<sub>4</sub> + jωC<sub>4</sub>(R<sub>1</sub>+R<sub>2</sub>)]</span></div>
-<div class="f"><span class="n">(c), (d) The −90° point</span><span class="big">ω<sub>0</sub> = 1/√(R<sub>1</sub>R<sub>2</sub>C<sub>3</sub>C<sub>4</sub>), f<sub>0</sub> = ω<sub>0</sub>/2π</span><br>|H(ω<sub>0</sub>)| = √(R<sub>1</sub>R<sub>2</sub>C<sub>3</sub>/C<sub>4</sub>)/(R<sub>1</sub>+R<sub>2</sub>) (= 0.5 if all equal), phase −π/2<br>V<sub>out</sub>(t) = A|H(ω<sub>0</sub>)| cos(2πf<sub>0</sub>t − 1.571)</div>
-<div class="f"><span class="n">All R equal, all C equal, at ω = kω<sub>0</sub></span>H = 1/(1 − k² + j2k) · k = ½: 0.8∠−0.927 · k = 2: 0.2∠−2.214 · k = 10: ≈ 0.01 (−40 dB)</div>
+<div class="f"><span class="n">(a) In impedances</span>
+\[H=\frac{Z_3Z_4}{Z_1Z_2+Z_3(Z_1+Z_2)+Z_3Z_4}\]</div>
+<div class="f"><span class="n">(b) In R and C</span>
+\[H=\frac{1}{1-\omega^2R_1R_2C_3C_4+j\omega C_4(R_1+R_2)}\]</div>
+<div class="f"><span class="n">(c), (d) The −90° point</span>
+\[\omega_0=\frac{1}{\sqrt{R_1R_2C_3C_4}},\qquad f_0=\frac{\omega_0}{2\pi}\]
+\[|H(\omega_0)|=\frac{\sqrt{R_1R_2C_3/C_4}}{R_1+R_2}\ \ (=0.5\text{ if all equal}),\qquad \angle H=-\frac{\pi}{2}\]
+\[V_\text{out}(t)=A\,|H(\omega_0)|\cos(2\pi f_0t-1.571)\]</div>
+<div class="f"><span class="n">All R equal, all C equal, at \(\omega=k\omega_0\)</span>
+\[H=\frac{1}{1-k^2+j2k}\]
+\(k=\tfrac12\): \(0.8\angle{-0.927}\) · \(k=2\): \(0.2\angle{-2.214}\) · \(k=10\): \(\approx0.01\) (−40 dB)</div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Resit 2024 Q2</span><br>R1 = R2 = 10 kΩ, C3 = C4 = 1 nF. ω<sub>0</sub> = 1/(RC) = 10<sup>5</sup> rad/s → <b>f<sub>0</sub> = 15.92 kHz</b>.<br>(d) V<sub>in</sub> = cos(<b>π</b>f<sub>0</sub>t): ω = ω<sub>0</sub>/2 = 50 000 rad/s. k = ½: H = 1/(0.75 + j1) = 0.8∠−0.927.<br><b>V<sub>out</sub>(t) = 0.8 cos(50 000 t − 0.927) V</b></div>
-<div class="ex"><span class="t">Final 2023 Q2 (no values given)</span><br>Answer (a), (b) as above. (c) <b>f<sub>0</sub> = 1/(2π√(R<sub>1</sub>R<sub>2</sub>C<sub>3</sub>C<sub>4</sub>))</b>. (d) <b>V<sub>out</sub>(t) = [√(R<sub>1</sub>R<sub>2</sub>C<sub>3</sub>/C<sub>4</sub>)/(R<sub>1</sub>+R<sub>2</sub>)] cos(2πf<sub>0</sub>t − π/2)</b>. Say the paper gives no values.</div>
-<div class="trap"><b class="h">Traps</b> · C3 goes to the output, not to ground: don't confuse it with a simple RC ladder. · The output goes back to the − input as well, so it's still negative feedback: use v+ = v−. · πf<sub>0</sub> vs 2πf<sub>0</sub>.</div>
+<div class="ex"><span class="t">Worked: Resit 2024 Q2</span><br>R1 = R2 = 10 kΩ, C3 = C4 = 1 nF. \(\omega _{0} = 1/(RC) = 10^{5}\) rad/s → <b>\(f_{0} = 15.92\) kHz</b>.<br>\((d) V_\text{in} = \cos\)(<b>\(\pi\)</b>\(f_{0}t\)): \(\omega = \omega _{0}/2 = 50\,000\) rad/s. k = ½: \(H = 1/(0.75 + j1) = 0.8\angle{-}0.927\).<br><b>\(V_\text{out}(t) = 0.8 \cos (50\,000 t - 0.927)\) V</b></div>
+<div class="ex"><span class="t">Final 2023 Q2 (no values given)</span><br>Answer (a), (b) as above. (c) <b>\(f_{0} = 1/(2\pi \sqrt{R_{1}R_{2}C_{3}C_{4}})\)</b>. (d) <b>\(V_\text{out}(t) = [\sqrt{R_{1}R_{2}C_{3}/C_{4}}/(R_{1}+R_{2})] \cos (2\pi f_{0}t - \pi /2)\)</b>. Say the paper gives no values.</div>
+<div class="trap"><b class="h">Traps</b> · C3 goes to the output, not to ground: don't confuse it with a simple RC ladder. · The output goes back to the − input as well, so it's still negative feedback: use v+ = v−. \(\cdot \pi f_{0}\) vs \(2\pi f_{0}\).</div>
 </div>
 </div>
 </section>
@@ -664,21 +718,26 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="head"><span class="code">2D</span><div><h2>Q2 families D and E</h2><div class="where">Final 2022 Q2 · Resit 2023 Q2 · Final 2021 Q2 · Resit 2022 Q2 · Topic 15 §5, §6</div></div></div>
 <div class="grid2">
 <div>
-<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/f2022-2.png"><div class="cap">Family D (Final 2022 Q2): C1 into + input, R2 to ground; R3 to ground, R4 ∥ C5 feedback</div></div></div>
-<div class="f"><span class="n">Family D</span><span class="big">e<sub>1</sub> = V<sub>in</sub> jωC<sub>1</sub>R<sub>2</sub>/(1 + jωC<sub>1</sub>R<sub>2</sub>)</span><br><span class="big">V<sub>out</sub> = e<sub>2</sub>(1 + Z<sub>45</sub>/R<sub>3</sub>), Z<sub>45</sub> = R<sub>4</sub>/(1 + jωR<sub>4</sub>C<sub>5</sub>)</span>, e<sub>2</sub> = e<sub>1</sub><br>Without the C1 input (Resit 2023): H = 1 + Z<sub>45</sub>/R<sub>3</sub></div>
-<div class="ex"><span class="t">Worked: Final 2022 Q2c</span><br>C1 = 100 μF, R2 = 10 kΩ: ωC1R2 = 4398, so e<sub>1</sub> ≈ V<sub>in</sub> at 7 kHz.<br>Z<sub>45</sub> = 8379 − j3685. 1 + Z<sub>45</sub>/1k = 9.379 − j3.685 = 10.08∠−0.374.<br><b>V<sub>out</sub>(t) = 10.08 cos(43 982 t − 0.374) V</b></div>
+<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/f2022-2.png"><div class="cap">Family D (Final 2022 Q2): C1 into + input, R2 to ground; R3 to ground, \(R_{4} \parallel C_{5}\) feedback</div></div></div>
+<div class="f"><span class="n">Family D</span>
+\[e_1=V_\text{in}\,\frac{j\omega C_1R_2}{1+j\omega C_1R_2},\qquad e_2=e_1\]
+\[V_\text{out}=e_2\left(1+\frac{Z_{45}}{R_3}\right),\qquad Z_{45}=\frac{R_4}{1+j\omega R_4C_5}\]
+Without the C1 input (Resit 2023): \(H=1+Z_{45}/R_3\)</div>
+<div class="ex"><span class="t">Worked: Final 2022 Q2c</span><br>C1 = 100 μF, R2 = 10 kΩ: \(\omega C_{1}R_{2} = 4398\), so \(e_{1} \approx V_\text{in}\) at 7 kHz.<br>\(Z_{45} = 8379 - j3685\). \(1 + Z_{45}/1k = 9.379 - j3.685 = 10.08\angle{-}0.374\).<br><b>\(V_\text{out}(t) = 10.08 \cos (43\,982 t - 0.374)\) V</b></div>
 <table>
 <tr><th>Resit 2023 Q2</th><th>Answer</th></tr>
 <tr><td>(b) 1 kHz</td><td class="a">20.47 dB, −0.260 rad (−14.9°)</td></tr>
-<tr><td>(c) 10 kHz</td><td class="a">3.653 cos(62 832 t − 0.982) V</td></tr>
+<tr><td>(c) 10 kHz</td><td class="a">\(3.653 \cos (62\,832 t - 0.982)\) V</td></tr>
 </table>
 </div>
 <div>
-<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/f2021-2.png"><div class="cap">Family E (Final 2021 Q2): difference amp, Rf ∥ Cf in both places</div></div></div>
-<div class="f"><span class="n">Family E</span><span class="big">H<sub>1</sub> = −Z<sub>f</sub>/R<sub>i</sub>, &nbsp;H<sub>2</sub> = +Z<sub>f</sub>/R<sub>i</sub>, &nbsp;Z<sub>f</sub> = R<sub>f</sub>/(1 + jωR<sub>f</sub>C<sub>f</sub>)</span><br>V<sub>out</sub> = (Z<sub>f</sub>/R<sub>i</sub>)(V<sub>s2</sub> − V<sub>s1</sub>) (subtract the <b>phasors</b>)<br>At dc: H<sub>1</sub>(0) = −R<sub>f</sub>/R<sub>i</sub>, H<sub>2</sub>(0) = +R<sub>f</sub>/R<sub>i</sub></div>
-<div class="ex"><span class="t">Worked: Final 2021 Q2c</span><br>A1 = 1 V, A2 = 2 V (same cos, same f = 10 kHz): V<sub>s2</sub> − V<sub>s1</sub> = 1∠0.<br>Z<sub>f</sub>/R<sub>i</sub> = 10/(1 + j0.628) = 8.467∠−0.561 → <b>V<sub>out</sub>(t) = 8.467 cos(2π·10<sup>4</sup>t − 0.561) V</b></div>
-<div class="ex"><span class="t">Worked: Resit 2022 Q2 (dc)</span><br>R<sub>i</sub> = 1 kΩ, R<sub>f</sub> = 5 kΩ: <b>H<sub>1</sub>(0) = −5, H<sub>2</sub>(0) = +5</b>. V<sub>s1</sub> = −0.8 V, V<sub>s2</sub> = 1.2 V: <b>V<sub>out</sub> = 5 × 2 = 10 V</b></div>
-<div class="trap"><b class="h">Traps</b> · At dc capacitors are <b>open</b>. · The + side divider Z<sub>f</sub>/(R<sub>i</sub>+Z<sub>f</sub>) times the gain (R<sub>i</sub>+Z<sub>f</sub>)/R<sub>i</sub> gives exactly +Z<sub>f</sub>/R<sub>i</sub>.</div>
+<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/f2021-2.png"><div class="cap">Family E (Final 2021 Q2): difference amp, Rf \(\parallel\) Cf in both places</div></div></div>
+<div class="f"><span class="n">Family E</span>
+\[H_1=-\frac{Z_f}{R_i},\qquad H_2=+\frac{Z_f}{R_i},\qquad Z_f=\frac{R_f}{1+j\omega R_fC_f}\]
+\(V_\text{out}=\dfrac{Z_f}{R_i}\,(V_{s2}-V_{s1})\) (subtract the <b>phasors</b>)<br>At dc: \(H_1(0)=-R_f/R_i\), \(H_2(0)=+R_f/R_i\)</div>
+<div class="ex"><span class="t">Worked: Final 2021 Q2c</span><br>A1 = 1 V, A2 = 2 V (same \(\cos\), same f = 10 kHz): \(V_\text{s2} - V_\text{s1} = 1\angle 0\).<br>\(Z_{f}/R_{i} = 10/(1 + j0.628) = 8.467\angle{-}0.561\) → <b>\(V_\text{out}(t) = 8.467 \cos (2\pi \cdot 10^{4}t - 0.561)\) V</b></div>
+<div class="ex"><span class="t">Worked: Resit 2022 Q2 (dc)</span><br>\(R_{i} = 1\) kΩ, \(R_{f} = 5\) kΩ: <b>\(H_{1}(0) = -5\), \(H_{2}(0) = +5\)</b>. \(V_\text{s1} = -0.8\) V, \(V_\text{s2} = 1.2\) V: <b>\(V_\text{out} = 5 \times 2 = 10\) V</b></div>
+<div class="trap"><b class="h">Traps</b> · At dc capacitors are <b>open</b>. · The + side divider \(Z_{f}/(R_{i}+Z_{f})\) times the gain \((R_{i}+Z_{f})/R_{i}\) gives exactly \(+Z_{f}/R_{i}\).</div>
 </div>
 </div>
 </section>
@@ -688,20 +747,26 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="head"><span class="code">2E</span><div><h2>Q2 family F: passive filters, and the R–L input op amp</h2><div class="where">Resit 2021 Q2 · Homework 3 Q2 · Homework 4 Q2 · Topic 14</div></div></div>
 <div class="grid2">
 <div>
-<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/r2021-2.png"><div class="cap">Resit 2021 Q2: Rs, then series C2, then L1 ∥ RL to ground</div></div></div>
-<div class="f"><span class="n">Resit 2021 Q2 in (a+jb)/(c+jd) form</span><span class="big">H = −ω²L<sub>1</sub>C<sub>2</sub>R<sub>L</sub> / [R<sub>L</sub> − ω²L<sub>1</sub>C<sub>2</sub>(R<sub>s</sub>+R<sub>L</sub>) + jω(L<sub>1</sub> + C<sub>2</sub>R<sub>s</sub>R<sub>L</sub>)]</span><br>Second-order high-pass. High f: R<sub>L</sub>/(R<sub>s</sub>+R<sub>L</sub>) = 0.5 (−6 dB).</div>
+<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/r2021-2.png"><div class="cap">Resit 2021 Q2: Rs, then series C2, then \(L_{1} \parallel RL\) to ground</div></div></div>
+<div class="f"><span class="n">Resit 2021 Q2 in (a+jb)/(c+jd) form</span>
+\[H=\frac{-\omega^2L_1C_2R_L}{R_L-\omega^2L_1C_2(R_s+R_L)+j\omega(L_1+C_2R_sR_L)}\]
+Second-order high-pass. High f: \(\dfrac{R_L}{R_s+R_L}=0.5\) (−6 dB).</div>
 <table>
 <tr><th>f</th><th>10 kHz</th><th>100 kHz</th><th>159 kHz</th><th>1 MHz</th><th>10 MHz</th></tr>
 <tr><td>gain</td><td>−48.1 dB</td><td>−10.2 dB</td><td>−7.0 dB</td><td>−6.0 dB</td><td>−6.0 dB</td></tr>
 <tr><td>phase</td><td>173°</td><td>100°</td><td>63°</td><td>9°</td><td>1°</td></tr>
 </table>
-<div class="ex"><span class="t">Worked: Resit 2021 Q2c</span><br>V<sub>s</sub> = sin(10<sup>6</sup>t): ω²LC = 1 → H = −1000/(−1000 + j2000) = 0.2 + j0.4 = 0.447∠1.107.<br>sin = cos(… − 1.571): <b>V<sub>m</sub> = 0.447 V, φ = 1.107 − 1.571 = −0.464 rad</b></div>
+<div class="ex"><span class="t">Worked: Resit 2021 Q2c</span><br>\(V_{s} = \sin (10^{6}t)\): \(\omega ^2LC = 1 \to H = -1000/(-1000 + j2000) = 0.2 + j0.4 = 0.447\angle 1.107\).<br>\(\sin = \cos (\dots - 1.571)\): <b>\(V_{m} = 0.447\) V, \(\varphi = 1.107 - 1.571 = -0.464\) rad</b></div>
 </div>
 <div>
-<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/hw/h3-2.png"><div class="cap">Homework 3 Q2: R1, then R2 ∥ C3, then C4 to ground</div></div></div>
-<div class="f"><span class="n">Homework 3 Q2</span><span class="big">H = Z<sub>4</sub>/(Z<sub>1</sub> + Z<sub>2</sub>∥Z<sub>3</sub> + Z<sub>4</sub>)</span><br>25 kHz: |H| = 0.4155, ∠H = −0.723 rad · V<sub>in</sub> = sin → <b>V<sub>out</sub> = 0.4155 cos(157 080 t − 2.294) V</b></div>
-<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/hw/h4-2.png"><div class="cap">Homework 4 Q2: R1 + L2 in, R3 ∥ C4 feedback</div></div></div>
-<div class="f"><span class="n">Homework 4 Q2</span><span class="big">H(f) = −[R<sub>3</sub>/(1 + j2πfR<sub>3</sub>C<sub>4</sub>)] / (R<sub>1</sub> + j2πfL<sub>2</sub>)</span><br>|H(1 kHz)| = 1.833 · f<sub>3dB</sub> = 1/(2πR<sub>3</sub>C<sub>4</sub>) = 32.88 kHz (the L2 corner is at 159 MHz, ignore it)<br><b>V<sub>out</sub> = 1.296 sin(2π·32 880 t + 2.356) V</b></div>
+<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/hw/h3-2.png"><div class="cap">Homework 3 Q2: R1, then \(R_{2} \parallel C_{3}\), then C4 to ground</div></div></div>
+<div class="f"><span class="n">Homework 3 Q2</span>
+\[H=\frac{Z_4}{Z_1+Z_2\parallel Z_3+Z_4}\]
+25 kHz: \(|H|=0.4155\), \(\angle H=-0.723\) rad · \(V_\text{in}\) is a sine →<br><b>\(V_\text{out}=0.4155\cos(157\,080\,t-2.294)\) V</b></div>
+<div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/hw/h4-2.png"><div class="cap">Homework 4 Q2: R1 + L2 in, \(R_{3} \parallel C_{4}\) feedback</div></div></div>
+<div class="f"><span class="n">Homework 4 Q2</span>
+\[H(f)=-\frac{R_3/(1+j2\pi fR_3C_4)}{R_1+j2\pi fL_2}\]
+\(|H(1\text{ kHz})|=1.833\) · \(f_\text{3dB}=\dfrac{1}{2\pi R_3C_4}=32.88\) kHz (the L2 corner is at 159 MHz, ignore it)<br><b>\(V_\text{out}=1.296\sin(2\pi\cdot32\,880\,t+2.356)\) V</b></div>
 <div class="trap"><b class="h">Traps</b> · Passive filters: the type comes from the limits (C open at dc, short at high f). · Two corners far apart: the near one sets the 3 dB point.</div>
 </div>
 </div>
@@ -715,24 +780,26 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <div class="cues"><p><b>Spot it:</b> "Vdc1", "Vdc2", "sketch Vout(t)", "maximum and minimum values", "period".</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>Upper level: D1 turns on when V<sub>out</sub> &gt; V<sub>dc1</sub> (+V<sub>th</sub>).</li>
-<li>Lower level: D2 turns on when V<sub>out</sub> &lt; −V<sub>dc2</sub> (−V<sub>th</sub>).</li>
-<li>Between the levels: both OFF, no current in R<sub>s</sub>, <b>V<sub>out</sub> = V<sub>ac</sub></b>.</li>
-<li>Max = the upper level if A is bigger, else A. Same for min.</li>
-<li>Period = input period. Clip starts at θ = sin⁻¹(level/A).</li>
+<li>Upper level: D1 turns on when \(V_\text{out} \gt V_\text{dc1} (+V_\text{th})\).</li>
+<li>Lower level: D2 turns on when \(V_\text{out} \lt -V_\text{dc2} (-V_\text{th})\).</li>
+<li>Between the levels: both OFF, no current in \(R_{s}\), <b>\(V_\text{out} = V_\text{ac}\)</b>.</li>
+<li>Max = the upper level if A is bigger, else A. Same for \(\min\).</li>
+<li>Period = input period. Clip starts at \(\theta = \sin ^{-1}\)(level/A).</li>
 </ol></div>
 </div>
 <svg class="wave" data-w="clip" viewBox="0 0 700 190"></svg>
 <p class="small">Sketch template (Final 2022 Q3: A = 5 V, levels ±1.5 V, 1 kHz). Input dashed, output solid, flat at the levels.</p>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Clipper</span><span class="big">V<sub>max</sub> = min(A, V<sub>dc1</sub> + V<sub>th</sub>) &nbsp; V<sub>min</sub> = max(−A, −V<sub>dc2</sub> − V<sub>th</sub>)</span><br>Ideal diodes: V<sub>th</sub> = 0</div>
+<div class="f"><span class="n">Clipper</span>
+\[V_\text{max}=\min(A,\ V_\text{dc1}+V_\text{th}),\qquad V_\text{min}=\max(-A,\ -V_\text{dc2}-V_\text{th})\]
+Ideal diodes: \(V_\text{th}=0\)</div>
 <h3>Drawing checklist</h3>
 <ol class="recipe">
 <li>Faint (dashed) input sine, mark A and T.</li>
 <li>Dashed horizontal lines at the two levels, labelled.</li>
 <li>Output: the sine, flat wherever it would cross a line.</li>
-<li>Mark V<sub>max</sub>, V<sub>min</sub>, T with numbers, axes with units.</li>
+<li>Mark \(V_\text{max}\), \(V_\text{min}\), T with numbers, axes with units.</li>
 </ol>
 </div>
 <div>
@@ -743,44 +810,44 @@ svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);borde
 <tr><td>Final 2023 Q1d</td><td>A 15, 3 and 4</td><td class="a">3 V, −4 V</td></tr>
 <tr><td>Resit 2024 Q1d</td><td>A 1.5, 0.7 and 0.7</td><td class="a">±0.7 V</td></tr>
 </table>
-<div class="trap"><b class="h">Traps</b> · If A is smaller than a level, that side isn't clipped (Resit 2023: min −1 V, not −1.5 V). · Vdc2's + is away from the output: the lower level is −Vdc2. · R<sub>s</sub> drops nothing while both diodes are off.</div>
+<div class="trap"><b class="h">Traps</b> · If A is smaller than a level, that side isn't clipped (Resit 2023: \(\min -1\) V, not −1.5 V). · Vdc2's + is away from the output: the lower level is −Vdc2. \(\cdot R_{s}\) drops nothing while both diodes are off.</div>
 </div>
 </div>
 </section>
 
 <!-- ======================= 3B ======================= -->
 <section class="sec">
-<div class="head"><span class="code">3B</span><div><h2>Q3: peak detector (diode, then C ∥ R<sub>L</sub>)</h2><div class="where">Final 2021 Q3 · Homework 4 Q1d · Topic 17 §3</div></div></div>
+<div class="head"><span class="code">3B</span><div><h2>Q3: peak detector (diode, then \(C \parallel R_{L}\))</h2><div class="where">Final 2021 Q3 · Homework 4 Q1d · Topic 17 §3</div></div></div>
 <div class="spot">
 <div class="fig"><img src="../img/papers/f2021-3.png"><div class="cap">Vs – Rs – D – output; C and RL in parallel to ground</div></div>
 <div class="cues"><p><b>Spot it:</b> a diode, then a capacitor and a load in parallel. "Maximum value and period of Vout in steady state", ripple, minimum.</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>τ = R<sub>L</sub>C. Compare with T = 1/f.</li>
-<li><b>Max</b> = A − V<sub>th</sub> (a little less if R<sub>s</sub> is large).</li>
-<li>After the peak (t = T/4) it decays: v = V<sub>max</sub>e<sup>−(t − T/4)/τ</sup>.</li>
-<li><b>Min</b>: where the decay meets the next rising sine: A sin(ωt) − V<sub>th</sub> = V<sub>max</sub>e<sup>−(t − T/4)/τ</sup>. Solve by trial (table below).</li>
-<li>Quick estimate if τ ≫ T: V<sub>min</sub> ≈ V<sub>max</sub>e<sup>−T/τ</sup> (a little low).</li>
+<li>\(\tau = R_{L}C\). Compare with T = 1/f.</li>
+<li><b>Max</b> \(= A - V_\text{th}\) (a little less if \(R_{s}\) is large).</li>
+<li>After the peak (t = T/4) it decays: \(v = V_\text{max}e^{-(t - T/4)/\tau}\).</li>
+<li><b>Min</b>: where the decay meets the next rising sine: \(A \sin (\omega t) - V_\text{th} = V_\text{max}e^{-(t - T/4)/\tau}\). Solve by trial (table below).</li>
+<li>Quick estimate if \(\tau \gg T\): \(V_\text{min} \approx V_\text{max}e^{-T/\tau}\) (a little low).</li>
 <li>Period = T (half-wave).</li>
 </ol></div>
 </div>
 <svg class="wave" data-w="peak" viewBox="0 0 700 190"></svg>
-<p class="small">Sketch template (Homework 4 Q1d: A = 5 V, V<sub>th</sub> 0.7 V, τ = T = 1 ms). Output follows the input up, then decays until the next rise catches it.</p>
+<p class="small">Sketch template (Homework 4 Q1d: A = 5 V, \(V_\text{th} 0.7\) V, \(\tau = T = 1\) ms). Output follows the input up, then decays until the next rise catches it.</p>
 <div class="grid2">
 <div>
 <div class="ex"><span class="t">Worked: Homework 4 Q1d, the trial table</span>
 <table>
-<tr><th>time into next cycle</th><th>5 sin − 0.7</th><th>4.3 e<sup>−(t−0.25 ms)/1 ms</sup></th></tr>
+<tr><th>time into next cycle</th><th>\(5 \sin - 0.7\)</th><th>\(4.3 e^{-(t-0.25 \text{ms})/1 \text{ms}}\)</th></tr>
 <tr><td>0.060 ms</td><td>1.141</td><td>1.913</td></tr>
 <tr><td>0.080 ms</td><td>1.709</td><td>1.875</td></tr>
 <tr><td>0.086 ms</td><td>1.872</td><td>1.864</td></tr>
 </table>
-They meet at about 0.086 ms: <b>V<sub>max</sub> = 4.3 V, V<sub>min</sub> ≈ 1.86 V</b></div>
+They meet at about 0.086 ms: <b>\(V_\text{max} = 4.3\) V, \(V_\text{min} \approx 1.86\) V</b></div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Final 2021 Q3</span><br>A = 5 V, 50 Hz (T = 20 ms), R<sub>s</sub> = 10 Ω, R<sub>L</sub> = 1 kΩ, C = 100 μF: τ = 0.1 s = 5T, small ripple.<br>Ideal and ignoring R<sub>s</sub>: <b>max 5 V, min ≈ 4.17 V</b> (quick estimate 5e<sup>−0.2</sup> = 4.09). <b>Period 20 ms.</b><br>Including R<sub>s</sub> (simulation): max 4.79 V, min 4.04 V. Write the hand answer and mention R<sub>s</sub> lowers it slightly.</div>
+<div class="ex"><span class="t">Worked: Final 2021 Q3</span><br>A = 5 V, 50 Hz (T = 20 ms), \(R_{s}\) = 10 Ω, \(R_{L} = 1\) kΩ, C = 100 μF: \(\tau = 0.1 s = 5T\), small ripple.<br>Ideal and ignoring \(R_{s}\): <b>\(\max 5\) V, \(\min \approx 4.17\) V</b> (quick estimate \(5e^{-0.2} = 4.09\)). <b>Period 20 ms.</b><br>Including \(R_{s}\) (simulation): \(\max 4.79\) V, \(\min 4.04\) V. Write the hand answer and mention \(R_{s}\) lowers it slightly.</div>
 <h3>Drawing checklist</h3>
-<ol class="recipe"><li>Dashed sine. <li>Output follows it up to the first peak.<li>Gentle exponential fall (almost straight if τ ≫ T).<li>Meets the next rising sine, follows it up again.<li>Mark V<sub>max</sub>, V<sub>min</sub>, T.</ol>
+<ol class="recipe"><li>Dashed sine. <li>Output follows it up to the first peak.<li>Gentle exponential fall (almost straight if \(\tau \gg T\)).<li>Meets the next rising sine, follows it up again.<li>Mark \(V_\text{max}\), \(V_\text{min}\), T.</ol>
 </div>
 </div>
 </section>
@@ -791,22 +858,28 @@ They meet at about 0.086 ms: <b>V<sub>max</sub> = 4.3 V, V<sub>min</sub> ≈ 1.8
 <div class="grid2">
 <div>
 <div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/r2022-3.png"><div class="cap">Half-wave (Resit 2022 Q3): Vs – Rs – D – RL, no capacitor</div></div></div>
-<div class="f"><span class="n">Half-wave rectifier</span><span class="big">v<sub>o</sub> = v<sub>i</sub> − V<sub>th</sub> when v<sub>i</sub> &gt; V<sub>th</sub>, else 0</span><br>With R<sub>s</sub>: I<sub>RL</sub> = (A − V<sub>th</sub>)/(R<sub>s</sub> + R<sub>L</sub>) at the peak · period T · average A/π (ideal)</div>
-<div class="f"><span class="n">Full-wave and bridge</span>v<sub>o</sub> = |v<sub>i</sub>| − V<sub>th</sub> (centre-tap), |v<sub>i</sub>| − 2V<sub>th</sub> (bridge) · period T/2 · average 2A/π</div>
+<div class="f"><span class="n">Half-wave rectifier</span>
+\[v_o=\begin{cases}v_i-V_\text{th} &amp; v_i&gt;V_\text{th}\\ 0 &amp; \text{otherwise}\end{cases}\]
+With \(R_s\): \(I_{RL}=\dfrac{A-V_\text{th}}{R_s+R_L}\) at the peak · period T · average \(A/\pi\) (ideal)</div>
+<div class="f"><span class="n">Full-wave and bridge</span>
+\[v_o=|v_i|-V_\text{th}\ \text{(centre-tap)},\qquad v_o=|v_i|-2V_\text{th}\ \text{(bridge)}\]
+Period T/2 · average \(2A/\pi\)</div>
 <svg class="wave" data-w="half" viewBox="0 0 700 170"></svg>
-<p class="small">Half-wave current (Resit 2022 Q3: max 199.6 μA, period 250 μs).</p>
+<p class="small">Half-wave current (Resit 2022 Q3: \(\max 199.6\) μA, period 250 μs).</p>
 <table>
 <tr><th>Paper</th><th>Answer</th></tr>
-<tr><td>Resit 2022 Q3 (1 V, 4 kHz, 10 Ω, 5 kΩ)</td><td class="a">I<sub>max</sub> = 199.6 μA, T = 250 μs</td></tr>
+<tr><td>Resit 2022 Q3 (1 V, 4 kHz, 10 Ω, 5 kΩ)</td><td class="a">\(I_\text{max} = 199.6\) μA, T = 250 μs</td></tr>
 <tr><td>Final 2025 Q1e (bridge, 23:1)</td><td class="a">8.6 V <span class="off">official</span></td></tr>
 </table>
 </div>
 <div>
 <div class="spot" style="grid-template-columns:1fr"><div class="fig"><img src="../img/papers/r2021-3.png"><div class="cap">Clamper (Resit 2021 Q3): V1 – C2 – node 2; diode from node 2 to +V4; R5 to ground</div></div></div>
-<div class="f"><span class="n">Clamper (diode holds node 2 ≤ V<sub>4</sub>)</span><span class="big">e<sub>2</sub> = v<sub>1</sub> − (A − V<sub>4</sub>)</span><br>max V<sub>4</sub> · min V<sub>4</sub> − 2A · average V<sub>4</sub> − A · same period, same shape<br>Through R5: divide each by R5 (needs R5·C ≫ T so it doesn't droop)</div>
+<div class="f"><span class="n">Clamper (diode holds node 2 ≤ \(V_4\))</span>
+\[e_2=v_1-(A-V_4)\]
+max \(V_4\) · min \(V_4-2A\) · average \(V_4-A\) · same period, same shape<br>Through R5: divide each by R5 (needs \(R_5C\gg T\) so it doesn't droop)</div>
 <svg class="wave" data-w="clamp" viewBox="0 0 700 170"></svg>
-<p class="small">Clamper template with A = 2 V, V<sub>4</sub> = 1 V: the sine is pushed down until its top touches 1 V.</p>
-<div class="ex"><span class="t">Worked: Resit 2021 Q3 (A = V4 = 1 V, R5 = 10 kΩ)</span><br>Shift A − V<sub>4</sub> = 0: e<sub>2</sub> = v<sub>1</sub>. <b>I(R5): max 0.1 mA, min −0.1 mA, average 0, period 1 ms</b>.</div>
+<p class="small">Clamper template with A = 2 V, \(V_{4} = 1\) V: the sine is pushed down until its top touches 1 V.</p>
+<div class="ex"><span class="t">Worked: Resit 2021 Q3 (A = V4 = 1 V, R5 = 10 kΩ)</span><br>Shift \(A - V_{4} = 0\): \(e_{2} = v_{1}\). <b>I(R5): \(\max 0.1\) mA, \(\min -0.1\) mA, average 0, period 1 ms</b>.</div>
 <div class="trap"><b class="h">Traps</b> · Half-wave keeps the period; full-wave halves it. · Bridge = two drops. · Clamper: the C is in <b>series</b> (peak detector: C to ground).</div>
 </div>
 </div>
@@ -821,31 +894,33 @@ They meet at about 0.086 ms: <b>V<sub>max</sub> = 4.3 V, V<sub>min</sub> ≈ 1.8
 <h3>Recipe</h3>
 <ol class="recipe">
 <li>T = 1/f. Half period T/2.</li>
-<li>τ = RC.</li>
-<li>x = e<sup>−(T/2)/τ</sup>.</li>
-<li>V<sub>max</sub> = V/(1 + x), V<sub>min</sub> = Vx/(1 + x). Symmetric about V/2.</li>
-<li>Period of v<sub>C</sub> = T.</li>
+<li>\(\tau = RC\).</li>
+<li>\(x = e^{-(T/2)/\tau}\).</li>
+<li>\(V_\text{max} = V/(1 + x)\), \(V_\text{min}\) = Vx/(1 + x). Symmetric about V/2.</li>
+<li>Period of \(v_{C} = T\).</li>
 <li>Sketch with the checklist.</li>
 </ol></div>
 </div>
 <svg class="wave" data-w="square" viewBox="0 0 700 200"></svg>
-<p class="small">Sketch template (Final 2025 Q3: 0/8 V, 5 kHz, τ = 220 μs). Square wave dashed, v<sub>C</sub> solid between 3.106 V and 4.894 V.</p>
+<p class="small">Sketch template (Final 2025 Q3: 0/8 V, 5 kHz, \(\tau = 220\) μs). Square wave dashed, \(v_{C}\) solid between 3.106 V and 4.894 V.</p>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">Steady state, 50% duty</span><span class="big">V<sub>max</sub> = V/(1 + x), &nbsp;V<sub>min</sub> = Vx/(1 + x), &nbsp;x = e<sup>−T/(2τ)</sup></span><br>Why: in each half the gap to the target shrinks by x. Up: V<sub>max</sub> = V − (V − V<sub>min</sub>)x. Down: V<sub>min</sub> = V<sub>max</sub>x. Solve the two.</div>
-<div class="ex"><span class="t">Worked: Final 2025 Q3 (official)</span><br>V = 8 V, f = 5 kHz → T = <b>200 μs</b>. τ = 10k × 22n = 220 μs. x = e<sup>−100/220</sup> = 0.6348.<br><b>V<sub>max</sub> = 8/1.6348 = 4.894 V · V<sub>min</sub> = 3.106 V</b></div>
+<div class="f"><span class="n">Steady state, 50% duty</span>
+\[V_\text{max}=\frac{V}{1+x},\qquad V_\text{min}=\frac{Vx}{1+x},\qquad x=e^{-T/(2\tau)}\]
+Why: in each half the gap to the target shrinks by x. Up: \(V_\text{max}=V-(V-V_\text{min})x\). Down: \(V_\text{min}=V_\text{max}\,x\). Solve the two.</div>
+<div class="ex"><span class="t">Worked: Final 2025 Q3 (official)</span><br>V = 8 V, f = 5 kHz → T = <b>200 μs</b>. \(\tau = 10k \times 22n = 220\) μs. \(x = e^{-100/220} = 0.6348\).<br><b>\(V_\text{max} = 8/1.6348 = 4.894 V \cdot V_\text{min} = 3.106\) V</b></div>
 </div>
 <div>
 <h3>Drawing checklist</h3>
 <ol class="recipe">
 <li>Square wave faint, 0 to V, period T.</li>
-<li>Dashed lines at V<sub>max</sub> and V<sub>min</sub>, symmetric about V/2.</li>
+<li>Dashed lines at \(V_\text{max}\) and \(V_\text{min}\), symmetric about V/2.</li>
 <li>High halves: rising curve, steep then flattening (concave down).</li>
 <li>Low halves: falling curve (concave up).</li>
-<li>Peaks exactly where the square wave falls. Label T, V<sub>max</sub>, V<sub>min</sub>.</li>
+<li>Peaks exactly where the square wave falls. Label T, \(V_\text{max}\), \(V_\text{min}\).</li>
 </ol>
-<div class="ex"><span class="t">Practice (new numbers)</span><br>0/10 V, 2 kHz, R = 4.7 kΩ, C = 47 nF: τ = 220.9 μs, x = 0.3225 → V<sub>max</sub> = 7.562 V, V<sub>min</sub> = 2.438 V, T = 500 μs.</div>
-<div class="trap"><b class="h">Traps</b> · Use the <b>half</b> period in x. · "Low first": the first half is 0 V, so the sketch starts by falling. · τ ≈ T/2 gives a near-triangle; τ ≪ T gives near-square edges.</div>
+<div class="ex"><span class="t">Practice (new numbers)</span><br>0/10 V, 2 kHz, R = 4.7 kΩ, C = 47 nF: \(\tau = 220.9\) μs, \(x = 0.3225 \to V_\text{max} = 7.562\) V, \(V_\text{min} = 2.438\) V, T = 500 μs.</div>
+<div class="trap"><b class="h">Traps</b> · Use the <b>half</b> period in x. · "Low first": the first half is 0 V, so the sketch starts by falling. \(\cdot \tau \approx T/2\) gives a near-triangle; \(\tau \ll T\) gives near-square edges.</div>
 </div>
 </div>
 </section>
@@ -854,30 +929,33 @@ They meet at about 0.086 ms: <b>V<sub>max</sub> = 4.3 V, V<sub>min</sub> ≈ 1.8
 <section class="sec">
 <div class="head"><span class="code">3E</span><div><h2>Q3: FET amplifier with a source resistor</h2><div class="where">Final 2023 Q3 · Resit 2024 Q3 · Topic 6 worked example</div></div></div>
 <div class="spot">
-<div class="fig"><img src="../img/papers/f2023-3.png"><div class="cap">Vs – Rs – gate (no current). g<sub>m</sub>V<sub>gs</sub> from drain to source node. R1 source to ground. R2 drain to ground.</div></div>
-<div class="cues"><p><b>Spot it:</b> "g<sub>m</sub>V<sub>gs</sub>", "transfer function H = Vo/Vs in terms of Rs, R1, R2 and gm", "what value of g<sub>m</sub> so that H = 20 dB".</p>
+<div class="fig"><img src="../img/papers/f2023-3.png"><div class="cap">Vs – Rs – gate (no current). \(g_{m}V_\text{gs}\) from drain to source node. R1 source to ground. R2 drain to ground.</div></div>
+<div class="cues"><p><b>Spot it:</b> "\(g_{m}V_\text{gs}\)", "transfer function H = Vo/Vs in terms of Rs, R1, R2 and gm", "what value of \(g_{m}\) so that H = 20 dB".</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>No gate current → no drop on R<sub>s</sub> → gate at V<sub>s</sub>.</li>
-<li>V<sub>gs</sub> = V<sub>s</sub> − (source voltage) = V<sub>s</sub> − g<sub>m</sub>V<sub>gs</sub>R<sub>1</sub>.</li>
-<li>So V<sub>gs</sub> = V<sub>s</sub>/(1 + g<sub>m</sub>R<sub>1</sub>).</li>
-<li>The same current comes up through R<sub>2</sub>: V<sub>o</sub> = −g<sub>m</sub>V<sub>gs</sub>R<sub>2</sub>.</li>
-<li>dB → number: |H| = 10<sup>dB/20</sup>. Then g<sub>m</sub> from the formula below.</li>
+<li>No gate current → no drop on \(R_{s}\) → gate at \(V_{s}\).</li>
+<li>\(V_\text{gs} = V_{s} -\) (source voltage) = \(V_{s}\) − \(g_{m}\)\(V_\text{gs}\)\(R_{1}\).</li>
+<li>So \(V_\text{gs} = V_{s}/(1 + g_{m}R_{1})\).</li>
+<li>The same current comes up through \(R_{2}\): \(V_{o} = -g_{m}V_\text{gs}R_{2}\).</li>
+<li>dB → number: \(|H| = 10^{\text{dB}/20}\). Then \(g_{m}\) from the formula below.</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">(a) Transfer function</span><span class="big">H = −g<sub>m</sub>R<sub>2</sub> / (1 + g<sub>m</sub>R<sub>1</sub>)</span> &nbsp; (R<sub>s</sub> drops out)</div>
-<div class="f"><span class="n">(b) g<sub>m</sub> for a gain of |H|</span><span class="big">g<sub>m</sub> = |H| / (R<sub>2</sub> − |H|R<sub>1</sub>)</span><br>Only possible if R<sub>2</sub> &gt; |H|R<sub>1</sub> (the gain can't exceed R<sub>2</sub>/R<sub>1</sub>)</div>
+<div class="f"><span class="n">(a) Transfer function</span>
+\[H=\frac{-g_mR_2}{1+g_mR_1}\qquad(R_s\text{ drops out})\]</div>
+<div class="f"><span class="n">(b) \(g_m\) for a gain of |H|</span>
+\[g_m=\frac{|H|}{R_2-|H|R_1}\]
+Only possible if \(R_2&gt;|H|R_1\) (the gain can't exceed \(R_2/R_1\))</div>
 <table>
 <tr><th>dB</th><td>20</td><td>26</td><td>30</td><td>34</td><td>40</td></tr>
 <tr><th>|H|</th><td>10</td><td>19.95</td><td>31.62</td><td>50.12</td><td>100</td></tr>
 </table>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Final 2023 Q3</span><br>R<sub>1</sub> = 500 Ω, R<sub>2</sub> = 10 kΩ, 20 dB → |H| = 10.<br><b>g<sub>m</sub> = 10/(10 000 − 5000) = 2 mS</b></div>
-<div class="ex"><span class="t">Worked: Resit 2024 Q3</span><br>R<sub>1</sub> = 470 Ω, R<sub>2</sub> = 22 kΩ, 30 dB → |H| = 31.62.<br><b>g<sub>m</sub> = 31.62/(22 000 − 14 862) = 4.43 mS</b></div>
-<div class="trap"><b class="h">Traps</b> · H is negative (inverting): the dB uses |H|. · Don't include R<sub>s</sub>: no gate current. · 10 log is for power; voltage gain uses 20 log.</div>
+<div class="ex"><span class="t">Worked: Final 2023 Q3</span><br>\(R_{1} = 500\) Ω, \(R_{2} = 10\) kΩ, 20 dB → |H| = 10.<br><b>\(g_{m} = 10/(10\,000 - 5000) = 2\) mS</b></div>
+<div class="ex"><span class="t">Worked: Resit 2024 Q3</span><br>\(R_{1} = 470\) Ω, \(R_{2} = 22\) kΩ, 30 dB → |H| = 31.62.<br><b>\(g_{m} = 31.62/(22\,000 - 14\,862) = 4.43\) mS</b></div>
+<div class="trap"><b class="h">Traps</b> · H is negative (inverting): the dB uses |H|. · Don't include \(R_{s}\): no gate current. \(\cdot 10 \log\) is for power; voltage gain uses \(20 \log\).</div>
 </div>
 </div>
 </section>
@@ -887,24 +965,26 @@ They meet at about 0.086 ms: <b>V<sub>max</sub> = 4.3 V, V<sub>min</sub> ≈ 1.8
 <div class="head"><span class="code">3F</span><div><h2>Q3: transformer feeding a resonant load</h2><div class="where">Final 2024 Q3 · Resit 2025 Q3 · Topic 13</div></div></div>
 <div class="spot">
 <div class="fig"><img src="../img/papers/f2024-3.png"><div class="cap">Vs – Rs – primary. Secondary: Rload + Lload in series, all in parallel with Cload. e3 across the load.</div></div>
-<div class="cues"><p><b>Spot it:</b> transformer, "Rload, Lload, Cload", "analytical expression for Zload(jω)", "real and imaginary parts at 1 kHz", "amplitude of the voltage on node 3".</p>
+<div class="cues"><p><b>Spot it:</b> transformer, "Rload, Lload, Cload", "analytical expression for Zload\((j\omega )\)", "real and imaginary parts at 1 kHz", "amplitude of the voltage on node 3".</p>
 <h3>Recipe</h3>
 <ol class="recipe">
-<li>(a) Z<sub>load</sub> = (R + jωL) ∥ 1/(jωC), simplified (formula below).</li>
-<li>(b) Complex mode with ω = 2πf → a + jb.</li>
-<li>(c) Reflect: Z' = n²Z<sub>load</sub>. Primary: |V<sub>1</sub>| = |V<sub>s</sub>| |Z'|/|R<sub>s</sub> + Z'|.</li>
-<li>|e<sub>3</sub>| = |V<sub>1</sub>|/n.</li>
-<li>Check f<sub>0</sub> = 1/(2π√(LC)): near it, |Z<sub>load</sub>| is huge and |e<sub>3</sub>| ≈ |V<sub>s</sub>|/n.</li>
+<li>\((a) Z_\text{load} = (R + j\omega L) \parallel 1/(j\omega C)\), simplified (formula below).</li>
+<li>(b) Complex mode with \(\omega = 2\pi f \to a +\) jb.</li>
+<li>(c) Reflect: \(Z' = n^2Z_\text{load}\). Primary: \(|V_{1}| = |V_{s}| |Z'|/|R_{s} + Z'|\).</li>
+<li>\(|e_{3}| = |V_{1}|/n\).</li>
+<li>Check \(f_{0} = 1/(2\pi \sqrt{LC})\): near it, \(|Z_\text{load}|\) is huge and \(|e_{3}| \approx |V_{s}|/n\).</li>
 </ol></div>
 </div>
 <div class="grid2">
 <div>
-<div class="f"><span class="n">(a) Load impedance</span><span class="big">Z<sub>load</sub> = (R + jωL) / (1 − ω²LC + jωRC)</span></div>
-<div class="f"><span class="n">(c) Secondary voltage</span><span class="big">|e<sub>3</sub>| = (|V<sub>s</sub>|/n) × |n²Z<sub>load</sub>| / |R<sub>s</sub> + n²Z<sub>load</sub>|</span></div>
-<div class="ex"><span class="t">Worked: Final 2024 Q3</span><br>1 kHz, R = 10 Ω, L = 220 mH, C = 100 nF: ωL = 1382.3, ω²LC = 0.8685, ωRC = 0.00628.<br><b>Z<sub>load</sub> = 577 + j10 486 Ω</b>. f<sub>0</sub> = 1073 Hz (close: big Z).<br>(c) n not given: assume 10:1 (Resit 2025), say so. <b>|e<sub>3</sub>| ≈ 0.100 V</b></div>
+<div class="f"><span class="n">(a) Load impedance</span>
+\[Z_\text{load}=\frac{R+j\omega L}{1-\omega^2LC+j\omega RC}\]</div>
+<div class="f"><span class="n">(c) Secondary voltage</span>
+\[|e_3|=\frac{|V_s|}{n}\cdot\frac{|n^2Z_\text{load}|}{|R_s+n^2Z_\text{load}|}\]</div>
+<div class="ex"><span class="t">Worked: Final 2024 Q3</span><br>1 kHz, R = 10 Ω, L = 220 mH, C = 100 nF: \(\omega L = 1382.3\), \(\omega ^2LC = 0.8685\), \(\omega RC = 0.00628\).<br><b>\(Z_\text{load} = 577 + j10\,486\) Ω</b>. \(f_{0} = 1073\) Hz (close: big Z).<br>(c) n not given: assume 10:1 (Resit 2025), say so. <b>\(|e_{3}| \approx 0.100\) V</b></div>
 </div>
 <div>
-<div class="ex"><span class="t">Worked: Resit 2025 Q3 (n = 10)</span><br>R = 15 Ω, L = 180 mH, C = 120 nF at 1 kHz: <b>Z<sub>load</sub> = 687.6 + j7627 Ω</b>. f<sub>0</sub> = 1083 Hz.<br>Z' = 100 Z<sub>load</sub> ≈ 0.77 MΩ ≫ 100 Ω → V<sub>1</sub> ≈ 1 V → <b>|e<sub>3</sub>| ≈ 0.100 V</b> (0.09996)</div>
+<div class="ex"><span class="t">Worked: Resit 2025 Q3 (n = 10)</span><br>R = 15 Ω, L = 180 mH, C = 120 nF at 1 kHz: <b>\(Z_\text{load} = 687.6 + j7627\) Ω</b>. \(f_{0} = 1083\) Hz.<br>\(Z' = 100 Z_\text{load} \approx 0.77\) MΩ ≫ 100 Ω → \(V_{1} \approx 1\) V → <b>\(|e_{3}| \approx 0.100\) V</b> (0.09996)</div>
 <div class="trap"><b class="h">Traps</b> · C is across the <b>whole</b> R + L branch, not just L. · Reflect with n², the voltage with n. · A missing turns ratio: assume one, state it, give the general formula too.</div>
 </div>
 </div>
@@ -918,31 +998,31 @@ They meet at about 0.086 ms: <b>V<sub>max</sub> = 4.3 V, V<sub>min</sub> ≈ 1.8
 <h3>Every number</h3>
 <ol class="recipe">
 <li>Has a <b>unit</b> (V, mA, Ω, μs, rad, Hz, W, S, dB).</li>
-<li>Prefix sensible? τ in μs or ms compared with the times in the question.</li>
+<li>Prefix sensible? \(\tau\) in μs or ms compared with the times in the question.</li>
 <li>Sign matches the arrow or direction asked, and you said the direction.</li>
 <li>Angles in rad, with ° if the box shows (°).</li>
 <li>Roughly the same size as the past-paper table for that slot.</li>
 </ol>
-<h3>Every V<sub>out</sub>(t)</h3>
+<h3>Every \(V_\text{out}(t)\)</h3>
 <ol class="recipe">
-<li>Same ω as the input (and the right one: πf<sub>0</sub> means f<sub>0</sub>/2).</li>
-<li>Same function as the input (sin stays sin), or converted properly.</li>
-<li>Inverting? The phase includes +π.</li>
+<li>Same \(\omega\) as the input (and the right one: \(\pi f_{0}\) means \(f_{0}/2\)).</li>
+<li>Same function as the input (\(\sin\) stays \(\sin\)), or converted properly.</li>
+<li>Inverting? The phase includes \(+\pi\).</li>
 <li>A real time function: no j in it.</li>
 </ol>
 </div>
 <div>
 <h3>Every formula part ("symbols only")</h3>
 <ol class="recipe">
-<li>Only the symbols the question uses (R1, C3, ω…).</li>
+<li>Only the symbols the question uses \((R_{1}, C_{3}, \omega \dots )\).</li>
 <li>Simplified to one fraction.</li>
-<li>Check a limit: ω → 0 and ω → ∞ give what the circuit does.</li>
+<li>Check a limit: \(\omega \to 0\) and \(\omega \to \infty\) give what the circuit does.</li>
 </ol>
 <h3>Every sketch</h3>
 <ol class="recipe">
 <li>Axes labelled with units.</li>
 <li>Input dashed, output solid.</li>
-<li>Max, min and period written as numbers.</li>
+<li>Max, \(\min\) and period written as numbers.</li>
 </ol>
 <h3>If time is left</h3>
 <p>Redo the part you were least sure of a second way: nodal ↔ Thévenin, or the formula ↔ the calculator in complex mode.</p>

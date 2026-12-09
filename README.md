@@ -6,7 +6,7 @@ Cram notes for **EEEN20020 Electrical and Electronic Circuits** (Prof. Peter Ken
 
 Start at **[TOPICS.md](TOPICS.md)** (progress tracker). Day-by-day plan to the exam: **[PLAN.md](PLAN.md)**.
 
-- 📘 **Print and bring in: [exam-playbook.pdf](exam-playbook.pdf)** (25 pages). Every question type in Kennedy's papers, each with the real figure, a recipe, formulas, worked examples and every past answer. Source: [playbook/playbook.html](playbook/playbook.html)
+- 📘 **Print and bring in: [exam-playbook.pdf](exam-playbook.pdf)** (24 pages, formulas typeset in LaTeX). Every question type in Kennedy's papers, each with the real figure, a recipe, formulas, worked examples and every past answer. Source: [playbook/playbook.html](playbook/playbook.html)
 - The sheet to **print and bring in** (open-book exam): **[formula-sheet.md](formula-sheet.md)**
 - Confusing bits I asked about, plus slips found in the material: **[questions-asked.md](questions-asked.md)**
 - Past finals: [2025](papers/2025.md) · [2024](papers/2024.md) · [2023](papers/2023.md) · [2022](papers/2022.md) · [2021](papers/2021.md)

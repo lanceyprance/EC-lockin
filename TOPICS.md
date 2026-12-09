@@ -46,8 +46,8 @@ Final 2023 Q3 and Resit 2024 Q3 were a whole question on Topic 6. Op amps are in
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 6 | [Controlled sources and amplifier models](notes/06-controlled-sources.md) | L10, L11 all | [F2025 Q1b · F2023 Q3 · R2024 Q3 · HW1 Q2 · HW2 Q1b, Q1c](questions/06-controlled-sources.md) | ●● | ☐ | ☐ |
-| 7 | [Operational amplifiers](notes/07-op-amps.md) | L12, L13, L14 all | [HW2 Q2 · R2022 Q2](questions/07-op-amps.md) | ●●● (needed for Q2) | ☐ | ☐ |
+| 6 | [Controlled sources and amplifier models](notes/06-controlled-sources.md) | L10, L11 all | [F2025 Q1b · F2023 Q3 · R2024 Q3 · HW1 Q2 · HW2 Q1b, Q1c](questions/06-controlled-sources.md) | ●● | ✅ | ✅ |
+| 7 | [Operational amplifiers](notes/07-op-amps.md) | L12, L13, L14 all | [HW2 Q2 · R2022 Q2](questions/07-op-amps.md) | ●●● (needed for Q2) | ✅ | ✅ |
 
 ## Chapter 4: Dynamic circuits (Lectures 15 to 17)
 
@@ -140,4 +140,4 @@ Do these **after** the past papers. Same layout: Q1 (5 × 20%), Q2, Q3. New numb
 | Lab exercises | — | ✗ not in the final |
 
 ---
-**Progress:** 0 / 18 topics
+**Progress:** 2 / 18 topics

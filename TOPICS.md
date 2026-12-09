@@ -55,7 +55,7 @@ A transient Q1 part in every paper. Final 2025 Q3 was a whole question on it.
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 8 | [Capacitors and inductors](notes/08-capacitors-inductors.md) | L15, L16 all | [HW2 Q1a · L15 Ex 15.5](questions/08-capacitors-inductors.md) | ●● | ☐ | ☐ |
+| 8 | [Capacitors and inductors](notes/08-capacitors-inductors.md) | L15, L16 all | [HW2 Q1a · L15 Ex 15.5](questions/08-capacitors-inductors.md) | ●● | ✅ | ✅ |
 | 9 | [First-order transients](notes/09-transients.md) | L17 all | [F2025 Q3 · Q1b or Q1c of every paper · HW2 Q1d](questions/09-transients.md) | ●●● (every paper) | ☐ | ☐ |
 
 ## Chapter 5: Sinusoids and phasors (Lectures 18 to 20)
@@ -140,4 +140,4 @@ Do these **after** the past papers. Same layout: Q1 (5 × 20%), Q2, Q3. New numb
 | Lab exercises | — | ✗ not in the final |
 
 ---
-**Progress:** 2 / 18 topics
+**Progress:** 3 / 18 topics

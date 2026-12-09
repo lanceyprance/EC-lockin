@@ -449,6 +449,21 @@ check('T17 H4-1d crossing t', lo, 1.086e-3, 0.002); check('T17 H4-1d min exact',
 check('T17 F2021-3 min est', 4.79 * math.exp(-0.017 / 0.1), 4.04, 0.003)
 check('T17 M3', 6 * math.exp(-0.2), 4.91, 0.002)
 check('T18 E25-2 res', 10 / 255, 0.0392, 0.002); check('T18 E25-2 err%', 100 * 10 / 255 / 2 / 10, 0.196, 0.002)
+# Playbook general formulas
+for a, b, R, C in ((1, 2, 10e3, 1e-9), (2, 3, 10e3, 4e-9), (1, 3, 4.7e3, 2.2e-9)):
+    f0 = (1 + a) / (2 * pi * C * R * (a + b))
+    v, _ = solve([('V', 'i', 0, 1), ('R', 'i', 1, R), ('R', 1, 2, a * R), ('OPAMP', 0, 2, 3), ('R', 2, 3, b * R), ('C', 1, 3, C)], 2 * pi * f0)
+    check(f'PB famB |H(f0)| a={a} b={b}', abs(v[3]), b / (1 + a) / math.sqrt(2), 1e-6); check(f'PB famB phase a={a} b={b}', deg(v[3]), 135.0, 1e-6)
+R1, R2, R3, R4, C1, C2, w = 10e3, 22e3, 4.7e3, 33e3, 1e-9, 2.2e-9, 2 * pi * 3e3
+Zp = par(R2, 1 / (1j * w * C1)); Zf = par(R4, 1 / (1j * w * C2))
+v, _ = solve([('V', 'i', 0, 1), ('R', 'i', 'p', R1), ('R', 'p', 0, R2), ('C', 'p', 0, C1), ('OPAMP', 'p', 'n', 'o'), ('R', 'n', 0, R3), ('R', 'n', 'o', R4), ('C', 'n', 'o', C2)], w)
+check('PB famA general', v['o'], Zp / (R1 + Zp) * (1 + Zf / R3), 1e-9)
+check('PB FET gm formula F2023', 10 / (10e3 - 10 * 500), 2e-3); check('PB FET gm formula R2024', 10 ** 1.5 / (22e3 - 10 ** 1.5 * 470), 4.43e-3, 0.003)
+f_ = lambda t: 5 * math.sin(2 * pi * 50 * t) - 5 * math.exp(-(t - 0.005) / 0.1)
+lo, hi = 0.02, 0.025
+for _ in range(60):
+    mid = (lo + hi) / 2; lo, hi = (mid, hi) if f_(mid) < 0 else (lo, mid)
+check('PB F2021-3 ideal min (no Rs)', 5 * math.exp(-(lo - 0.005) / 0.1), 4.168, 0.003)
 
 print()
 print('FAILS:', fails)

@@ -2,7 +2,7 @@
 
 **Exam:** Tuesday 15 December. **2 hours. 3 questions, answer all: Q1 is 100 marks (5 parts of 20%), Q2 and Q3 are 50 marks each.** Same layout in all ten past papers. 65% of the module.
 
-**Open book.** Bring any printed notes, but no laptop or phone. A calculator is allowed. Print the [exam sheet](formula-sheet.md) and bring it.
+**Open book.** Bring any printed notes, but no laptop or phone. A calculator is allowed. Print the [exam playbook](exam-playbook.pdf) and the [exam sheet](formula-sheet.md) and bring both.
 
 **Plan:** [PLAN.md](PLAN.md) (day by day to Tue 15 Dec, light around your other exams).
 

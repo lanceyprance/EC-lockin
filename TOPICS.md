@@ -82,7 +82,7 @@ This is Question 2 (50 marks) every year, plus most Q1e parts.
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 14 | [Transfer functions and frequency response](notes/14-frequency-response.md) | L23 all, L24 all | [HW3 Q2 · R2021 Q2](questions/14-frequency-response.md) | ●●● | ☐ | ☐ |
+| 14 | [Transfer functions and frequency response](notes/14-frequency-response.md) | L23 all, L24 all | [HW3 Q2 · R2021 Q2](questions/14-frequency-response.md) | ●●● | ✅ | ✅ |
 | 15 | [Op-amp filters](notes/15-op-amp-filters.md) | L23 29–32, L24 | [Q2 of eight papers · Q1e of seven · HW4 Q2](questions/15-op-amp-filters.md) | ●●● (about 70 marks a year) | ☐ | ☐ |
 
 ## Chapter 8: Nonlinear circuits (Lectures 25 to 28)
@@ -140,4 +140,4 @@ Do these **after** the past papers. Same layout: Q1 (5 × 20%), Q2, Q3. New numb
 | Lab exercises | — | ✗ not in the final |
 
 ---
-**Progress:** 13 / 18 topics
+**Progress:** 14 / 18 topics

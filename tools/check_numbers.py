@@ -465,6 +465,19 @@ for _ in range(60):
     mid = (lo + hi) / 2; lo, hi = (mid, hi) if f_(mid) < 0 else (lo, mid)
 check('PB F2021-3 ideal min (no Rs)', 5 * math.exp(-(lo - 0.005) / 0.1), 4.168, 0.003)
 
+# Playbook Part 4 extras
+z = 3 + 4 * cmath.exp(-1j * pi / 2); check('PB4H 3cos+4sin mag', abs(z), 5.0); check('PB4H 3cos+4sin ang', cmath.phase(z), -0.927, 0.002)
+check('PB4L ripple est', 5 * 0.02 / (1000 * 100e-6), 1.0); check('PB4L ripple exact', 5 * (1 - math.exp(-0.2)), 0.906, 0.002)
+check('PB4L diode v', 0.025 * math.log(1e-3 / 1e-14 + 1), 0.633, 0.002)
+check('PB4C H1-1d Vth', 4.681e-3 * 1272, 5.954, 0.002)
+check('PB4E finite gain', 20e3 / (10e3 + 20e3 / 1e4), 1.9996, 1e-5)
+for d, x in ((-20, 0.1), (-3, 0.708), (3, 1.413), (6, 1.995), (10, 3.162), (20, 10), (40, 100), (60, 1000)): check(f'PB4D dB {d}', 10 ** (d / 20), x, 0.002)
+check('PB4J rms', 230 * math.sqrt(2), 325.3, 0.002)
+Zf = 1 / (1 / 1000 + 1j * 1000 * 2e-6); vo = -Zf / 500 * 5; check('PB4I Ex20.2 mag', abs(vo), 4.472); check('PB4I Ex20.2 ang', cmath.phase(vo), 2.034, 0.002)
+v = 5 / (1 + 20j); check('PB4I Ex20.1 mag', abs(v), 0.25, 0.002); check('PB4I Ex20.1 ang', cmath.phase(v), -1.52, 0.002)
+check('PB4A E9-1 e1', (10 * 3 + 5 * 2) / (9 - 4), 8.0); check('PB4A E9-1 e2', (5 * 3 + 10 * 2) / (9 - 4), 7.0)
+check('PB5 mains w', 2 * pi * 50, 314.2, 0.002); check('PB5 e^-2', math.exp(-2), 0.135, 0.003); check('PB5 ln2', math.log(2), 0.693, 0.002)
+
 print()
 print('FAILS:', fails)
 sys.exit(1 if fails else 0)

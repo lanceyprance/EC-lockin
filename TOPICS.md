@@ -27,9 +27,9 @@ Needed everywhere. Homework 0 and Homework 1 Q1a, Q1b live here.
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 1 | [Current, voltage and power](notes/01-current-voltage-power.md) | L1, L2 all | [L2 Ex 2.2, 2.3 · R2021 Q1a](questions/01-current-voltage-power.md) | ● | ☐ | ☐ |
-| 2 | [Circuit elements and Kirchhoff's laws](notes/02-elements-kirchhoff.md) | L3, L4 all | [L3 Ex 3.2 · L4 ST 4.1](questions/02-elements-kirchhoff.md) | ●● (used everywhere) | ☐ | ☐ |
-| 3 | [Series, parallel, voltage and current division](notes/03-series-parallel-division.md) | L5, L6 all | [HW0 Q1, Q2 · HW1 Q1a, Q1b](questions/03-series-parallel-division.md) | ●● | ☐ | ☐ |
+| 1 | [Current, voltage and power](notes/01-current-voltage-power.md) | L1, L2 all | [L2 Ex 2.2, 2.3 · R2021 Q1a](questions/01-current-voltage-power.md) | ● | ✅ | ✅ |
+| 2 | [Circuit elements and Kirchhoff's laws](notes/02-elements-kirchhoff.md) | L3, L4 all | [L3 Ex 3.2 · L4 ST 4.1](questions/02-elements-kirchhoff.md) | ●● (used everywhere) | ✅ | ✅ |
+| 3 | [Series, parallel, voltage and current division](notes/03-series-parallel-division.md) | L5, L6 all | [HW0 Q1, Q2 · HW1 Q1a, Q1b](questions/03-series-parallel-division.md) | ●● | ✅ | ✅ |
 
 ## Chapter 2: Analysis methods (Lectures 7 to 9)
 
@@ -37,8 +37,8 @@ A resistive Q1 part every year.
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 4 | [Superposition, Thévenin and Norton](notes/04-superposition-thevenin-norton.md) | L7, L8 all | [HW1 Q1c, Q1d · F2024 Q1a · R2025 Q1a](questions/04-superposition-thevenin-norton.md) | ●● | ☐ | ☐ |
-| 5 | [Node voltage analysis](notes/05-node-voltage.md) | L9 all | [F2025 Q1a · Q1b of every other paper](questions/05-node-voltage.md) | ●●● (every paper) | ☐ | ☐ |
+| 4 | [Superposition, Thévenin and Norton](notes/04-superposition-thevenin-norton.md) | L7, L8 all | [HW1 Q1c, Q1d · F2024 Q1a · R2025 Q1a](questions/04-superposition-thevenin-norton.md) | ●● | ✅ | ✅ |
+| 5 | [Node voltage analysis](notes/05-node-voltage.md) | L9 all | [F2025 Q1a · Q1b of every other paper](questions/05-node-voltage.md) | ●●● (every paper) | ✅ | ✅ |
 
 ## Chapter 3: Amplifiers (Lectures 10 to 14)
 
@@ -64,8 +64,8 @@ An impedance Q1 part in every paper. Writing Vout(t) is in every Q2.
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 10 | [Sinusoids, complex numbers and phasors](notes/10-sinusoids-phasors.md) | L18 all, L19 1–15 | [L18, L19 examples · HW3 2025 Q1a, Q1b](questions/10-sinusoids-phasors.md) | ●●● (needed for Q2) | ☐ | ☐ |
-| 11 | [Impedance and phasor analysis](notes/11-impedance.md) | L19 16–31, L20 all | [F2025 Q1d · Q1c or Q1d of every paper · HW3 Q1](questions/11-impedance.md) | ●●● (every paper) | ☐ | ☐ |
+| 10 | [Sinusoids, complex numbers and phasors](notes/10-sinusoids-phasors.md) | L18 all, L19 1–15 | [L18, L19 examples · HW3 2025 Q1a, Q1b](questions/10-sinusoids-phasors.md) | ●●● (needed for Q2) | ✅ | ✅ |
+| 11 | [Impedance and phasor analysis](notes/11-impedance.md) | L19 16–31, L20 all | [F2025 Q1d · Q1c or Q1d of every paper · HW3 Q1](questions/11-impedance.md) | ●●● (every paper) | ✅ | ✅ |
 
 ## Chapter 6: AC power, transformers and resonance (Lectures 21 and 22)
 
@@ -73,8 +73,8 @@ A power or transformer Q1 part in every paper. Final 2024 Q3 and Resit 2025 Q3 w
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 12 | [AC power and maximum power transfer](notes/12-ac-power.md) | L21 all | [F2024 Q1d · F2022 Q1a · R2025 Q1d · R2023 Q1a · HW3 Q1d](questions/12-ac-power.md) | ●●● | ☐ | ☐ |
-| 13 | [The ideal transformer and resonance](notes/13-transformer-resonance.md) | L22 all | [F2025 Q1c · F2024 Q3 · F2023 Q1a · F2021 Q1a · HW4 Q1a](questions/13-transformer-resonance.md) | ●●● | ☐ | ☐ |
+| 12 | [AC power and maximum power transfer](notes/12-ac-power.md) | L21 all | [F2024 Q1d · F2022 Q1a · R2025 Q1d · R2023 Q1a · HW3 Q1d](questions/12-ac-power.md) | ●●● | ✅ | ✅ |
+| 13 | [The ideal transformer and resonance](notes/13-transformer-resonance.md) | L22 all | [F2025 Q1c · F2024 Q3 · F2023 Q1a · F2021 Q1a · HW4 Q1a](questions/13-transformer-resonance.md) | ●●● | ✅ | ✅ |
 
 ## Chapter 7: Frequency response and filters (Lectures 23 and 24)
 
@@ -82,7 +82,7 @@ This is Question 2 (50 marks) every year, plus most Q1e parts.
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 14 | [Transfer functions and frequency response](notes/14-frequency-response.md) | L23 all, L24 all | [HW3 Q2 · R2021 Q2](questions/14-frequency-response.md) | ●●● | ☐ | ☐ |
+| 14 | [Transfer functions and frequency response](notes/14-frequency-response.md) | L23 all, L24 all | [HW3 Q2 · R2021 Q2](questions/14-frequency-response.md) | ●●● | ✅ | ✅ |
 | 15 | [Op-amp filters](notes/15-op-amp-filters.md) | L23 29–32, L24 | [Q2 of eight papers · Q1e of seven · HW4 Q2](questions/15-op-amp-filters.md) | ●●● (about 70 marks a year) | ☐ | ☐ |
 
 ## Chapter 8: Nonlinear circuits (Lectures 25 to 28)
@@ -140,4 +140,4 @@ Do these **after** the past papers. Same layout: Q1 (5 × 20%), Q2, Q3. New numb
 | Lab exercises | — | ✗ not in the final |
 
 ---
-**Progress:** 4 / 18 topics
+**Progress:** 14 / 18 topics

@@ -15,7 +15,7 @@
 @page{size:A4;margin:13mm 13mm 14mm}
 :root{--ink:#14213d;--soft:#55627a;--blue:#1f4fd1;--pale:#eef3fd;--line:#c9d4e6;--ok:#11804a;--bad:#c8322f;--amber:#b07800;--amb:#fff3d6}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);font:10.6pt/1.42 "Atkinson Hyperlegible",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;color:var(--ink);font:10.8pt/1.42 "Atkinson Hyperlegible",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 h1,h2,h3{font-family:Lexend,Arial,sans-serif;letter-spacing:-.01em;line-height:1.15;margin:0}
 h1{font-size:28pt}
 h2{font-size:17pt;margin:0 0 4px}
@@ -26,42 +26,42 @@ p{margin:3px 0 6px}
 .sec:first-child{break-before:auto}
 .head{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--blue);padding-bottom:6px;margin-bottom:8px}
 .code{flex:none;background:var(--blue);color:#fff;font:700 15pt Lexend,Arial;border-radius:8px;padding:4px 10px;min-width:48px;text-align:center}
-.where{color:var(--soft);font-size:9.5pt}
+.where{color:var(--soft);font-size:9.8pt}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:start}
-.spot{display:grid;grid-template-columns:44% 1fr;gap:12px;align-items:start;background:var(--pale);border-radius:10px;padding:8px 10px;break-inside:avoid}
+.spot{display:grid;grid-template-columns:44% 1fr;gap:12px;align-items:start;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;break-inside:avoid}
 .spot img,.fig img{width:100%;max-height:46mm;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:6px}
 .fig{break-inside:avoid}
-.fig .cap{font-size:9pt;color:var(--soft);text-align:center}
+.fig .cap{font-size:9.4pt;color:var(--soft);text-align:center}
 .cues b{color:var(--blue)}
 ol.recipe{margin:4px 0 6px;padding-left:22px}
 ol.recipe li{margin:2px 0}
 .f{border:2px solid var(--blue);border-radius:8px;padding:5px 10px;margin:6px 0;font-size:11.2pt;break-inside:avoid;background:#fff}
-.f .n{font:700 8.5pt Lexend,Arial;color:var(--blue);display:block}
+.f .n{font:700 9pt Lexend,Arial;color:var(--blue);display:block}
 .big{font-size:12.5pt;font-weight:700}
 .ex{border-left:5px solid var(--ok);padding:3px 0 3px 10px;margin:6px 0;break-inside:avoid}
 .ex .t{font:700 10pt Lexend,Arial;color:var(--ok)}
-.trap{background:var(--amb);border-left:5px solid var(--amber);border-radius:6px;padding:5px 10px;margin:6px 0;break-inside:avoid}
+.trap{background:#fff;border:1.5px solid var(--amber);border-left:6px solid var(--amber);border-radius:6px;padding:5px 10px;margin:6px 0;break-inside:avoid}
 .trap b.h{font-family:Lexend,Arial;color:var(--amber)}
-table{border-collapse:collapse;width:100%;margin:4px 0 6px;font-size:9pt;break-inside:auto}
+table{border-collapse:collapse;width:100%;margin:4px 0 6px;font-size:9.6pt;break-inside:auto}
 th,td{border:1px solid var(--line);padding:3px 5px;text-align:left;vertical-align:top}
-th{background:var(--pale);font-family:Lexend,Arial;font-weight:500}
+th{background:#fff;border-bottom:2px solid var(--ink);font-family:Lexend,Arial;font-weight:700}
 tr{break-inside:avoid}
 td.a{font-weight:700}
 td:first-child{white-space:nowrap}
 .idx td:first-child{white-space:nowrap}
-.off{color:var(--ok);font-size:8.5pt;font-weight:700}
+.off{color:var(--ok);font-size:9pt;font-weight:700}
 svg.wave{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;background:#fff}
-.small{font-size:9pt;color:var(--soft)}
+.small{font-size:9.5pt;color:var(--soft)}
 .fill{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:60mm;height:1.1em}
-.idx td{font-size:9.2pt;padding:2px 5px}
+.idx td{font-size:9.6pt;padding:2px 5px}
 .idx td:first-child{font:700 11pt Lexend,Arial;color:var(--blue);white-space:nowrap}
 .k{font-family:Lexend,Arial;font-weight:700}
 .cover{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.rt td{font-size:9.5pt;padding:2px 5px}
+.rt td{font-size:9.8pt;padding:2px 5px}
 .rt td:first-child{width:36px;font:700 9pt Lexend,Arial;color:var(--blue)}
 .ref h3{margin:6px 0 3px}
-.az{columns:3;column-gap:16px;font-size:9.3pt;line-height:1.3}
+.az{columns:3;column-gap:16px;font-size:9.6pt;line-height:1.3}
 .azl{font:700 12pt Lexend,Arial;color:var(--blue);margin:5px 0 1px;break-after:avoid}
 .aze{display:flex;justify-content:space-between;gap:6px;border-bottom:1px dotted var(--line);break-inside:avoid;padding:1px 0}
 .aze b{white-space:nowrap;color:var(--blue);font-weight:700}
@@ -650,6 +650,9 @@ Sine in: keep it sine, add \(\angle H\) to its phase.<br>Two frequencies: do eac
 <li>Phase: limits and the corner value (±45° first order, ±90° second order).</li>
 <li>Calculate 3 to 5 real points, plot them, join smoothly.</li>
 </ol>
+<div class="f"><span class="n">Shape test (30 seconds, before any algebra)</span>
+<b>1.</b> Input → Z<sub>1</sub> → − input, + grounded: inverting, \(H=-Z_2/Z_1\) ("virtual ground"). <b>2.</b> Input → divider → + input: \(H=\text{divider}\times(1+Z_f/Z_g)\). <b>3.</b> Two inputs: one at a time (the other = 0), then add. Different frequencies: add the two <b>time functions</b>, never the phasors. <b>4.</b> A node between the input and the − input: KCL at that node and at the − input (families B, C).</div>
+<div class="ex"><span class="t">Can't simplify H? You can still get (c) and (d)</span> Put the numbers straight into complex mode. Series \(R_1+C_1\) in, \(R_2\parallel C_2\) feedback (inverting band-pass): \(Z_1=R_1+\frac{1}{j\omega C_1}\), \(Z_2=\frac{R_2}{1+j\omega R_2C_2}\), \[H=\frac{-j\omega R_2C_1}{(1+j\omega R_1C_1)(1+j\omega R_2C_2)}\] Mock 1: 10k, 4 nF, 40k, 1 nF at 3979 Hz → <b>H = 2∠π</b>.</div>
 <div class="trap"><b class="h">Traps</b> · Values given in (c) but the formula asked in (b): give both. · If the paper gives no values (Final 2023 Q2c, d), answer with formulas only and say so. · The minus of an inverting filter \(= +\pi\) in the phase.</div>
 </div>
 </div>
@@ -747,6 +750,7 @@ Without the C1 input (Resit 2023): \(H=1+Z_{45}/R_3\)</div>
 \(V_\text{out}=\dfrac{Z_f}{R_i}\,(V_{s2}-V_{s1})\) (subtract the <b>phasors</b>)<br>At dc: \(H_1(0)=-R_f/R_i\), \(H_2(0)=+R_f/R_i\)</div>
 <div class="ex"><span class="t">Worked: Final 2021 Q2c</span><br>A1 = 1 V, A2 = 2 V (same \(\cos\), same f = 10 kHz): \(V_\text{s2} - V_\text{s1} = 1\angle 0\).<br>\(Z_{f}/R_{i} = 10/(1 + j0.628) = 8.467\angle{-}0.561\) → <b>\(V_\text{out}(t) = 8.467 \cos (2\pi \cdot 10^{4}t - 0.561)\) V</b></div>
 <div class="ex"><span class="t">Worked: Resit 2022 Q2 (dc)</span><br>\(R_{i} = 1\) kΩ, \(R_{f} = 5\) kΩ: <b>\(H_{1}(0) = -5\), \(H_{2}(0) = +5\)</b>. \(V_\text{s1} = -0.8\) V, \(V_\text{s2} = 1.2\) V: <b>\(V_\text{out} = 5 \times 2 = 10\) V</b></div>
+<div class="ex"><span class="t">Twist: the two sources at different frequencies (Mock 2)</span> You can't subtract the phasors. Superposition: \(V_{s1}\) alone through \(H_1=-Z_f/R_i\) at its f, \(V_{s2}\) alone through \(H_2=+Z_f/R_i\) at its f, then add the two cosines. \(R_i\) 2.2k, \(R_f\) 22k, \(C_f\) 1 nF, 0.5 cos at 5 kHz and 0.2 cos at 20 kHz: \(V_\text{out}=4.113\cos(2\pi\,5000t+2.537)+0.680\cos(2\pi\,20\,000t-1.224)\) V</div>
 <div class="trap"><b class="h">Traps</b> · At dc capacitors are <b>open</b>. · The + side divider \(Z_{f}/(R_{i}+Z_{f})\) times the gain \((R_{i}+Z_{f})/R_{i}\) gives exactly \(+Z_{f}/R_{i}\).</div>
 </div>
 </div>
@@ -930,6 +934,7 @@ Why: in each half the gap to the target shrinks by x. Up: \(V_\text{max}=V-(V-V_
 <li>Peaks exactly where the square wave falls. Label T, \(V_\text{max}\), \(V_\text{min}\).</li>
 </ol>
 <div class="ex"><span class="t">Practice (new numbers)</span><br>0/10 V, 2 kHz, R = 4.7 kΩ, C = 47 nF: \(\tau = 220.9\) μs, \(x = 0.3225 \to V_\text{max} = 7.562\) V, \(V_\text{min} = 2.438\) V, T = 500 μs.</div>
+<div class="ex"><span class="t">RL version (L instead of C, Mock 1)</span> \(\tau=L/R\). Same algebra with current: \(I_\text{max}=\frac{V/R}{1+x}\), \(I_\text{min}=\frac{(V/R)\,x}{1+x}\), average \(V/2R\). \(v_L=V_s-Ri\) <b>jumps</b>: \(V-RI_\text{min}\) at each rising edge, \(-RI_\text{max}\) at each falling edge, then decays to 0. 0/10 V, 5 kHz, 1k, 50 mH: τ = 50 μs, x = e<sup>−2</sup> → <b>8.808 and 1.192 mA, v<sub>L</sub> = ±8.808 V</b>.</div>
 <div class="trap"><b class="h">Traps</b> · Use the <b>half</b> period in x. · "Low first": the first half is 0 V, so the sketch starts by falling. \(\cdot \tau \approx T/2\) gives a near-triangle; \(\tau \ll T\) gives near-square edges.</div>
 </div>
 </div>
